@@ -50,7 +50,7 @@ const PHASES = [
       ["Redirect chains, loops, and 302s", "Multi-hop redirects that bleed link equity, temporary redirects where a permanent one is meant, and URLs that never resolve at all."],
       ["hreflang integrity", "For bilingual sites: whether language alternates point back at each other, whether they point at URLs your sitemap lists, and whether an x-default exists. Google discards a non-reciprocal alternate silently."],
       ["Core Web Vitals", "Largest Contentful Paint, layout shift, and blocking time from PageSpeed Insights."],
-      ["Bing verification", "Checked separately from Google, because ChatGPT grounds its search on Bing's index. A practice that watches only Google is half blind."],
+      ["Bing verification", "Checked separately from Google. Bing's index feeds Microsoft Copilot, DuckDuckGo and Yahoo, and Bing now reports how often Copilot cites a site."],
     ],
   },
   {
@@ -79,6 +79,7 @@ const PHASES = [
       ["Scored out of ten", "Every prompt and engine pair rated absent, mentioned, or recommended. Twenty cells, forty points, one number you can track month over month."],
       ["Who gets recommended instead", "We record the competitors that appear when you do not. That list is usually the most uncomfortable page in the report."],
       ["Citation source mapping", "Which third-party sources each engine cites: directories, local news, review sites, Reddit, chamber pages. Aggregated into a ranked list of the sources AI already trusts in your market, which becomes a concrete off-site plan rather than a vague instruction to build authority."],
+      ["ChatGPT Business Hub and Copilot citations", "Whether your business is claimed in ChatGPT Business Hub, where OpenAI lets you keep your details current and see how often ChatGPT mentions you. If your site is verified in Bing, we also read how often Copilot cites it and which pages it uses."],
       ["Brand mentions, not just citations", "A mention with no link still counts, and unlinked mentions are the highest-weighted AI visibility signal reported by practitioners."],
       ["Stability re-runs", "AI answers are probabilistic. Every prompt that scores is run twice, and anything that only appears once is flagged as unstable rather than banked as a win."],
     ],
@@ -103,7 +104,7 @@ const faqs = [
   },
   {
     q: "Why do you check Bing separately from Google?",
-    a: "Because ChatGPT grounds its search results on Bing's index. If your site is invisible to Bing, it is invisible inside the tool a growing share of your buyers now ask first, no matter how well you rank on Google. Most audits never look.",
+    a: "Bing's index feeds Microsoft Copilot, DuckDuckGo and Yahoo, and ChatGPT uses it as one of several sources. A verified site also gets Bing's AI citation report, which shows how often Copilot quotes you and which pages it quotes. Setup takes about ten minutes.",
   },
   {
     q: "What do I actually receive?",
