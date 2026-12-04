@@ -72,10 +72,10 @@ const PHASES = [
     num: "03",
     name: "Do AI engines recommend you?",
     lede:
-      "The part nobody else runs. Five questions a real buyer would ask, put to four engines in clean sessions, scored, and screenshotted. The hero artifact is usually the screenshot of an engine recommending your competitor.",
+      "The part nobody else runs. Five questions a real buyer would ask, put to four engines, scored, and screenshotted. The hero artifact is usually the screenshot of an engine recommending your competitor.",
     checks: [
       ["Five buyer-intent prompts", "Category and location, problem intent, use-case recommendation, a direct brand check, and a real pre-purchase question. Plus a Spanish version where the market is genuinely bilingual, and not where it is not."],
-      ["Four engines", "ChatGPT, Google AI Overviews, Perplexity, and Grok. Clean sessions, no signed-in personalisation."],
+      ["Four engines", "ChatGPT, Google AI Overviews, Perplexity, and Grok, each set up so your own history stays out of the answer. A private window works for Google and Perplexity. It does not work for ChatGPT, which remembers you by account, so we use Temporary Chat. Grok requires a sign-in, so we start a fresh conversation."],
       ["Scored out of ten", "Every prompt and engine pair rated absent, mentioned, or recommended. Twenty cells, forty points, one number you can track month over month."],
       ["Who gets recommended instead", "We record the competitors that appear when you do not. That list is usually the most uncomfortable page in the report."],
       ["Citation source mapping", "Which third-party sources each engine cites: directories, local news, review sites, Reddit, chamber pages. Aggregated into a ranked list of the sources AI already trusts in your market, which becomes a concrete off-site plan rather than a vague instruction to build authority."],
