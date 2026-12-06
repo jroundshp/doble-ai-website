@@ -49,7 +49,7 @@ const TOOLS = [
   ],
   [
     "Both",
-    "How we work ourselves. One does the work and the other checks it, and they catch different mistakes.",
+    "Our own setup. Claude does the work and GrokBot checks it. Each one catches things the other misses.",
   ],
 ];
 
