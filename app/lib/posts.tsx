@@ -627,7 +627,151 @@ const aiToSiFaqES = [
   },
 ];
 
+const ownerGuideFaqEN = [
+  {
+    q: "Can I use just one?",
+    a: "Yes. Two is better for anything with money or your reputation on it, but one assistant that knows your business beats two that don't.",
+  },
+  {
+    q: "Do I need to be technical?",
+    a: "No. If you can write an email, you can use either one. Organizing your information takes longer than learning the tool.",
+  },
+  {
+    q: "What do they cost?",
+    a: "Both have paid monthly plans, and the prices change. Check each company's own site, because the third-party articles we read on Grok Bot's pricing didn't agree with each other.",
+  },
+  {
+    q: "Can I switch later?",
+    a: "Yes, if your business information is in plain documents you own. Keep it there and not only in a chat history.",
+  },
+  {
+    q: "Can either one answer customers for me?",
+    a: "Either can draft the reply. Read it before it goes out, especially if it includes a price or a promise.",
+  },
+];
+
 export const posts: Post[] = [
+  {
+    slug: "claude-or-grok-bot-small-business",
+    faq: ownerGuideFaqEN,
+    title: "Claude or Grok Bot: which one should run your business?",
+    excerpt:
+      "We use Claude and Grok Bot every day. What each one is good at, where each has been wrong, and which to start with.",
+    date: "December 6, 2026",
+    dateISO: "2026-12-06",
+    category: "AI Tools",
+    readTime: "5 min read",
+    coverImage: "/work/claude-or-grok-bot-en.jpg",
+    coverAlt:
+      "Start with Claude if your business runs on documents and files, or start with Grok Bot if you run your business from your phone",
+    keywords:
+      "Claude or Grok Bot for small business, Grok Bot reminders, Grok Bot iPhone app, best AI assistant for business owners, Claude for documents, using two AI assistants together, AI setup for small business, bilingual AI implementation Colorado",
+    content: (
+      <>
+        <p>
+          If your business runs on documents and files, start with Claude. If you run it from your phone, start with Grok Bot. I pay for both, and the most useful thing I do with them is make one check the other.
+        </p>
+        <p>
+          That answer comes from using the two AI (<a href="/blog/trump-says-si-musk-says-superintelligence">SI</a>) assistants on our own work and our clients&apos; work. It isn&apos;t a lab test, and both products change often enough that some of this will age.
+        </p>
+        <h2>What is Claude better at?</h2>
+        <p>
+          Keeping a lot of files in view at once.
+        </p>
+        <p>
+          In December we added a third product to our website. Before it went live, Claude searched the whole site for anything that would contradict it. Our Presence page said we never sell the AI setup on its own. A file that AI search engines read said, word for word, &ldquo;There is no third product.&rdquo; Two old blog posts still said we had two.
+        </p>
+        <p>
+          Claude listed them all, we decided what each should say, and it made the changes in English. Gisella approved the Spanish.
+        </p>
+        <p>
+          Your version might be a price increase. The new price goes on the menu, but the old one is still on your website, your catering sheet and a Facebook post from March.
+        </p>
+        <p>
+          Long documents are the other half of it. Leases, bid packets, a year of sales exports: I give Claude the folder and ask what doesn&apos;t add up.
+        </p>
+        <h2>What is Grok Bot better at?</h2>
+        <p>
+          Being there when you&apos;re not at your desk. I start something on the laptop and pick it up in the iPhone app without moving anything over. For an owner who spends the day on a job site or behind a counter, that can matter more than anything else on this page. Claude has a phone app too, but the work I do in Claude lives in folders on my laptop.
+        </p>
+        <p>
+          It also keeps working whether your computer is open or closed. Grok Bot runs in the cloud, so a routine you set up at your desk still goes off while the laptop is shut in your bag. You can wake up to a summary it put together overnight. It can also start a job when an email lands. I have one watching an inbox now.
+        </p>
+        <p>
+          It helps me manage my schedule, too. I drop the schedule into Grok Bot and it can remind me the day before, while there&apos;s still time to get ready. The reminders are fantastic. I&apos;d tell an owner to start there: paste in this week&apos;s schedule and you&apos;ll know in a day or two whether it helps.
+        </p>
+        <p>
+          It also digs up details in its research that Claude misses. In August it sent us a memo on what firms like ours charge. We checked it and changed our own pricing that week.
+        </p>
+        <p>
+          And it&apos;s a tough reader. I sent it our new product page and it came back with seven notes. One was that a line about our Spanish made it sound as if Gisella would personally read every reply a client ever sends. She won&apos;t, and we fixed it. It also told us we had undersold Grok Bot. I checked, and it had a point.
+        </p>
+        <h2>Where do they get it wrong?</h2>
+        <p>
+          Both of them make mistakes with complete confidence.
+        </p>
+        <p>
+          Grok Bot finds more, and not all of it is right. It once gave us a statewide count that didn&apos;t match the report it cited. It told us a link was broken when the link worked. Another time it asked us to fix a sentence that wasn&apos;t in the draft.
+        </p>
+        <p>
+          Claude trusts its own notes too much. It once repeated a contract date from a call summary. Grok Bot had read the actual document, and the date was wrong.
+        </p>
+        <p>
+          So I don&apos;t send a number to a customer, a lender or a government office until a person has looked at the source.
+        </p>
+        <h2>How do you use them together?</h2>
+        <p>
+          Try it this week with something you were going to send anyway, like a quote or a proposal.
+        </p>
+        <ol>
+          <li>Write it in Claude, with your price list and your notes in front of it.</li>
+          <li>Paste it into Grok Bot and ask: &ldquo;What&apos;s wrong with this? What would the customer question?&rdquo;</li>
+          <li>Check each point yourself. Some will be wrong.</li>
+          <li>Fix the ones that hold up, and send it.</li>
+        </ol>
+        <img
+          src="/work/claude-or-grok-bot-flow-en.jpg"
+          alt="Three steps: Claude writes it with your price list and notes, Grok Bot says what is wrong, and you check each point before sending"
+        />
+        <p>
+          Nearly every brief we run through this comes back with something worth fixing.
+        </p>
+        <h2>Which one should you start with?</h2>
+        <p>
+          Start with Claude if:
+        </p>
+        <ul>
+          <li>your work lives in documents, spreadsheets or a website</li>
+          <li>you need the same facts to match in a lot of places</li>
+          <li>you do your thinking at a desk</li>
+        </ul>
+        <p>
+          Start with Grok Bot if:
+        </p>
+        <ul>
+          <li>you run the business from your phone</li>
+          <li>you want one assistant to talk to through the day</li>
+          <li>you want it working while your computer is closed</li>
+          <li>you want help managing your schedule, with reminders the day before</li>
+          <li>you&apos;d like something running this week, before you organize any files</li>
+        </ul>
+        <p>
+          If you go with Claude, start in the regular app. I work in it through a code editor, which is a steeper start, and <a href="/blog/grokbot-or-claude-agent-architecture">I wrote about that setup in September</a>.
+        </p>
+        <p>
+          If you already pay for one of them, stay there for a month before adding the other. What you put in matters more than which one you picked: your prices, your services, how you talk to customers. Write that down once and you can take it to either one.
+        </p>
+
+        <FAQ items={ownerGuideFaqEN} />
+        <p>
+          If you&apos;d rather have it built for you, that&apos;s the{" "}
+          <a href="/owner-setup">Owner&apos;s Setup</a>: $2,500 one time, or
+          $3,500 bilingual.
+        </p>
+        <CTA />
+      </>
+    ),
+  },
   {
     slug: "trump-dice-si-musk-dice-superinteligencia",
     faq: aiToSiFaqES,
@@ -1674,6 +1818,15 @@ export const posts: Post[] = [
       "GrokBot vs Claude, is Grok or Claude better for business, AI agents vs chatbots, build an AI agent for my business, Claude Code VS Code, always-on AI agents, AI agent architecture, running two AI models together, bilingual AI implementation Colorado",
     content: (
       <>
+        <p>
+          <em>
+            Just want to know which one to start with? Read the shorter owner&apos;s
+            guide:{" "}
+            <a href="/blog/claude-or-grok-bot-small-business">
+              Claude or Grok Bot: which one should run your business?
+            </a>
+          </em>
+        </p>
         <p>
           The question arrives in the same shape every time. Somebody has been
           typing into a chat window for a year, they have seen a demo of an

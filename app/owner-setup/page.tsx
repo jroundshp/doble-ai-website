@@ -53,7 +53,7 @@ const TOOLS = [
   ],
   [
     "Grok Bot",
-    "Runs your routines on a schedule in the cloud, like a morning brief, even with your laptop closed. Also the easiest place to start.",
+    "Goes where you go: start on your laptop, pick it up on your iPhone. Drop in your schedule and it can remind you the day before. It keeps working with your computer closed, and it's the easiest place to start.",
   ],
   [
     "Both",
@@ -214,7 +214,14 @@ export default function OwnerSetup() {
           </h2>
           <p className="text-[#a3a3a3] max-w-2xl mb-12 leading-relaxed">
             We run both, so we recommend whichever fits how you work. You
-            don&apos;t have to pick before the call.
+            don&apos;t have to pick before the call. Here&apos;s{" "}
+            <a
+              href="/blog/claude-or-grok-bot-small-business"
+              className="text-orange-500 hover:text-orange-400"
+            >
+              our guide to choosing
+            </a>
+            .
           </p>
           <div className="grid md:grid-cols-3 gap-6">
             {TOOLS.map(([name, detail]) => (
