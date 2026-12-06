@@ -164,7 +164,7 @@ const stepFourFaqES = [
   },
   {
     q: "¿Qué viene antes de la implementación de IA?",
-    a: "Que te encuentren. El Findability Report te dice dónde estás parado: si las máquinas pueden leer tu sitio, si la gente puede encontrarlo, si los motores de IA te recomiendan y quién está ganando tu mercado en tu lugar. Resuelto eso, la IA tiene qué multiplicar. Por eso vendemos 2 productos en ese orden y no 4 servicios en fila.",
+    a: "Que te encuentren. El Findability Report te dice dónde estás parado: si las máquinas pueden leer tu sitio, si la gente puede encontrarlo, si los motores de IA te recomiendan y quién está ganando tu mercado en tu lugar. Resuelto eso, la IA tiene qué multiplicar. Por eso el Findability Report va primero y Doble Presence después. Tu Sistema Doble es aparte, para dueños que quieren operar la IA por su cuenta.",
   },
   {
     q: "¿Cuánto tarda cada paso?",
@@ -4031,6 +4031,16 @@ export const posts: Post[] = [
     content: (
       <>
         <p>
+          <em>
+            Actualización, 6 de diciembre de 2026: ahora hay un tercer producto.{" "}
+            <a href="/es/owner-setup">Tu Sistema Doble</a> es una configuración de
+            IA, de pago único, para dueños que quieren operarla por su cuenta. Por
+            eso ya no es cierto lo que decimos más abajo, que la IA nunca fue algo
+            que se compre solo. El orden sigue siendo el mismo: primero, que tus
+            clientes te encuentren.
+          </em>
+        </p>
+        <p>
           El verano pasado cambiamos el orden de los servicios en nuestra propia
           página. Un cambio pequeño: cuatro tarjetas, números nuevos. Pero el
           orden era el argumento completo. Primero la auditoría, segundo el
@@ -5919,14 +5929,16 @@ export const posts: Post[] = [
           conocer el negocio no es un trabajo de configuración de cinco días.
         </p>
         <p>
-          Hoy hay dos productos, y este no es uno de ellos. El{" "}
+          Hoy tenemos tres productos, y el agente telefónico no es uno de ellos. El{" "}
           <a href="/es/findability-report">Findability Report</a> te dice dónde
           estás parado, y{" "}<a href="/es/doble-presence">Doble Presence</a> es
           el mes que sigue: construimos o reparamos el sitio y después lo
           operamos. Cuando el mes de un cliente pide un agente telefónico, se
           construye dentro de Presence, sobre el mismo espacio de trabajo que ya
           guarda los servicios, los precios, el área de cobertura y las
-          respuestas a lo que la gente de verdad llama a preguntar.
+          respuestas a lo que la gente de verdad llama a preguntar. El tercero,{" "}
+          <a href="/es/owner-setup">Tu Sistema Doble</a>, es una configuración de
+          IA que operas tú, y no incluye agente telefónico.
         </p>
         <p>
           Por eso la demostración es un número de teléfono y no una tabla de
@@ -5975,7 +5987,7 @@ export const posts: Post[] = [
           },
           {
             q: "¿Cuánto cuesta la recepcionista IA?",
-            a: "No existe un producto de recepcionista con precio propio. Doble AI vende 2 productos: el Findability Report por 1.500 dólares, y Doble Presence desde 2.500 dólares al mes en inglés y 3.500 bilingüe. Cuando el mes de un cliente pide un agente telefónico bilingüe, se construye dentro de Presence en lugar de cobrarse como una suscripción aparte.",
+            a: "No existe un producto de recepcionista con precio propio. Doble AI vende 3 productos: el Findability Report por 1.500 dólares, Doble Presence desde 2.500 dólares al mes en inglés y 3.500 bilingüe, y Tu Sistema Doble por 2.500 dólares, pago único, o 3.500 bilingüe. Cuando el mes de un cliente pide un agente telefónico bilingüe, se construye dentro de Presence en lugar de cobrarse como una suscripción aparte.",
           },
           {
             q: "¿Qué hace LUCI cuando no puede responder la pregunta de quien llama?",

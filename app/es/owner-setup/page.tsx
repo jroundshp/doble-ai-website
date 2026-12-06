@@ -56,7 +56,7 @@ const TOOLS = [
   ],
   [
     "Grok Bot",
-    "Conviene si prefieres un solo asistente con el que conversar durante el día, y es la forma más sencilla de empezar.",
+    "Conviene si prefieres un solo asistente con el que conversar durante el día, y es la forma más sencilla de empezar. También puede hacer tareas programadas, aunque tu laptop esté cerrada.",
   ],
   [
     "Los dos",
@@ -71,7 +71,11 @@ const faqs = [
   },
   {
     q: "¿Qué pasa cuando cambian las herramientas de IA?",
-    a: "Cambian seguido. La carpeta y las instrucciones se mantienen, y son la mayor parte del trabajo. Si un cambio rompe alguna función durante los primeros 30 días, la arreglamos como parte de la configuración. Después, a los clientes de Doble Presence se la arreglamos dentro del mes.",
+    a: "Cambian seguido. La carpeta y las instrucciones se mantienen, y son la mayor parte del trabajo. Si un cambio rompe alguna función durante los primeros 30 días, la arreglamos como parte de la configuración. Después de los 30 días, cada ajuste cuesta 250 dólares, precio fijo: una sesión para arreglar lo que se haya roto y ajustar las funciones que ya tienes. Las funciones nuevas tienen su propio precio fijo. Para los clientes de Doble Presence, todo eso va incluido en el mes.",
+  },
+  {
+    q: "¿Y si después quiero Doble Presence?",
+    a: "Si pasas a Doble Presence en los 90 días posteriores a tu configuración, te descontamos 1.500 dólares del primer mes. Es un solo crédito por cliente, así que no se suma al del Findability Report.",
   },
   {
     q: "¿Puedo hacerlo por mi cuenta?",
@@ -155,6 +159,10 @@ export default function OwnerSetupEs() {
             <span>
               <span className="text-orange-500 font-semibold">Incluido</span> en
               Doble Presence
+            </span>
+            <span>
+              <span className="text-orange-500 font-semibold">1.500 dólares</span>{" "}
+              de crédito si pasas a Presence en los primeros 90 días
             </span>
           </div>
           <div className="flex flex-wrap gap-4">
