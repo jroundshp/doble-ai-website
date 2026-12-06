@@ -68,7 +68,11 @@ const faqs = [
   },
   {
     q: "What happens when the AI tools change?",
-    a: "They change often. The folder and the brief stay the same, and those are most of the work. If a tool change breaks a role in the first 30 days, we fix it as part of the setup. After that, Doble Presence clients get it fixed inside the month.",
+    a: "They change often. The folder and the brief stay the same, and those are most of the work. If a tool change breaks a role in the first 30 days, we fix it as part of the setup. After that, a tune-up is a flat $250: one session to fix what broke and adjust the roles you have. New roles get their own fixed price. Doble Presence clients get all of it inside the month.",
+  },
+  {
+    q: "What if I want Doble Presence later?",
+    a: "Move to Doble Presence within 90 days of your setup and $1,500 comes off your first month. It is one credit per client, so it doesn't add to the credit from a Findability Report.",
   },
   {
     q: "Can I do this myself?",
@@ -151,6 +155,10 @@ export default function OwnerSetup() {
             <span>
               <span className="text-orange-500 font-semibold">Included</span> in
               Doble Presence
+            </span>
+            <span>
+              <span className="text-orange-500 font-semibold">$1,500</span>{" "}
+              credited if you move to Presence within 90 days
             </span>
           </div>
           <div className="flex flex-wrap gap-4">

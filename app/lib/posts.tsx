@@ -137,7 +137,7 @@ const stepFourFaqEN = [
   },
   {
     q: "What comes before AI implementation?",
-    a: "Findability. The Findability Report tells you where you stand: whether machines can read your site, whether people can find it, whether AI engines recommend you, and who is winning your market instead. Once that is settled, the AI has something to compound. That is why we sell two products in that order rather than four services in a row.",
+    a: "Findability. The Findability Report tells you where you stand: whether machines can read your site, whether people can find it, whether AI engines recommend you, and who is winning your market instead. Once that is settled, the AI has something to compound. That is why the Report comes first and Doble Presence follows. The Owner's Setup is a separate one-time build for owners who want to run the AI themselves.",
   },
   {
     q: "How long does each step take?",
@@ -3866,6 +3866,15 @@ export const posts: Post[] = [
     content: (
       <>
         <p>
+          <em>
+            Update, December 6, 2026: there is now a third product. The{" "}
+            <a href="/owner-setup">Owner&apos;s Setup</a> is a one-time AI setup
+            for owners who want to run it themselves, so the line below about AI
+            never being something you buy on its own is out of date. The order
+            still holds: make sure customers can find you first.
+          </em>
+        </p>
+        <p>
           Last summer we changed the order of the services on our own homepage.
           A small edit: four cards, new numbers. But the order was the whole
           argument. Audit first, competitive landscape second, brand and sales
@@ -5747,14 +5756,16 @@ export const posts: Post[] = [
           configuration job.
         </p>
         <p>
-          So there are two products now, and this is not one of them. The{" "}
+          So a phone agent is not one of our three products. The{" "}
           <a href="/findability-report">Findability Report</a> tells you where
           you stand, and{" "}<a href="/doble-presence">Doble Presence</a> is the
           month that follows: we build or repair the site, then run it. Where a
           client&apos;s month calls for a phone agent, it gets built inside
           Presence, on top of the same workspace that already holds the
           services, the pricing, the service area, and the answers to the
-          questions people actually call to ask.
+          questions people actually call to ask. The third, the{" "}
+          <a href="/owner-setup">Owner&apos;s Setup</a>, is a one-time AI setup
+          you run yourself, and it doesn&apos;t include a phone agent.
         </p>
         <p>
           Which is why the demo is a phone number rather than a pricing table.
@@ -5800,7 +5811,7 @@ export const posts: Post[] = [
           },
           {
             q: "How much does the AI receptionist cost?",
-            a: "There is no receptionist SKU. Doble AI sells two products: the Findability Report at $1,500, and Doble Presence from $2,500 a month in English and $3,500 a month bilingual. Where a client's month calls for a bilingual phone agent, it is built inside Presence rather than priced as a separate subscription.",
+            a: "There is no receptionist SKU. Doble AI sells three products: the Findability Report at $1,500, Doble Presence from $2,500 a month in English and $3,500 a month bilingual, and the Owner's Setup at $2,500 one time, or $3,500 bilingual. Where a client's month calls for a bilingual phone agent, it is built inside Presence rather than priced as a separate subscription.",
           },
           {
             q: "What does LUCI do when she can't answer a caller's question?",

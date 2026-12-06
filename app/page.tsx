@@ -32,7 +32,7 @@ const faqs = [
   },
   {
     q: "What is the Owner's Setup?",
-    a: "A one-time AI setup for owners who want to run it themselves, on Claude or Grok Bot. We build a folder your assistant reads first, a brief, six roles for your trade and two scheduled jobs, then train you for an hour and check in at 30 days. It is $2,500 in one language and $3,500 bilingual, and it is included in Doble Presence. Details are at dobleai.com/owner-setup.",
+    a: "A one-time AI setup for owners who want to run it themselves, on Claude or Grok Bot. We build a folder your assistant reads first, a brief, six roles for your trade and two scheduled jobs, then train you for an hour and check in at 30 days. It is $2,500 in one language and $3,500 bilingual, and it is included in Doble Presence. If you move to Presence within 90 days, $1,500 comes off your first month (one credit per client). Details are at dobleai.com/owner-setup.",
   },
   {
     q: "How much does this cost?",
