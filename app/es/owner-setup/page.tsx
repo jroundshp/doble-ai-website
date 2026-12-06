@@ -56,7 +56,7 @@ const TOOLS = [
   ],
   [
     "Grok Bot",
-    "Conviene si prefieres un solo asistente con el que conversar durante el día, y es la forma más sencilla de empezar. También puede hacer tareas programadas, aunque tu laptop esté cerrada.",
+    "Te acompaña a todas partes: empiezas en la laptop y sigues en el iPhone. Le pasas tu agenda y puede recordarte las cosas un día antes. Sigue trabajando aunque tu computadora esté cerrada, y es la forma más sencilla de empezar.",
   ],
   [
     "Los dos",
@@ -218,7 +218,14 @@ export default function OwnerSetupEs() {
           </h2>
           <p className="text-[#a3a3a3] max-w-2xl mb-12 leading-relaxed">
             Como usamos los dos, te recomendamos el que mejor se adapte a tu forma
-            de trabajar. No hace falta decidirlo antes de la llamada.
+            de trabajar. No hace falta decidirlo antes de la llamada.{" "}
+            <a
+              href="/blog/claude-o-grok-bot-para-tu-negocio"
+              className="text-orange-500 hover:text-orange-400"
+            >
+              Lee nuestra guía
+            </a>
+            .
           </p>
           <div className="grid md:grid-cols-3 gap-6">
             {TOOLS.map(([name, detail]) => (
