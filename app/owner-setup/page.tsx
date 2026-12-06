@@ -191,13 +191,15 @@ export default function OwnerSetup() {
             ))}
           </div>
           <p className="text-[#a3a3a3] text-lg leading-relaxed mt-10 max-w-3xl">
-            What you get is a second set of eyes on everything that matters.
-            We build each brief in Claude, then send it to GrokBot to pick
-            apart. Nearly every brief comes back with something worth fixing: a
-            number that doesn&apos;t match its source, a gap in the plan, a
-            claim nobody can back up. Because they come from different AI
-            companies, they rarely miss the same thing. You get those mistakes
-            caught before they reach a customer, and a better final product.
+            What you get is two AIs and a person on everything we build. We
+            write each brief in Claude, then send it to GrokBot to pick apart.
+            Nearly every brief comes back with something worth fixing: a number
+            that doesn&apos;t match its source, a gap in the plan, a claim
+            nobody can back up. Because they come from different AI companies,
+            they rarely miss the same thing. Then one of us reads it before we
+            hand it to you, and Gisella, a native Spanish speaker, checks
+            anything in Spanish. Mistakes get caught before they reach a
+            customer, and the final product is better for it.
           </p>
         </div>
       </section>
