@@ -11,7 +11,7 @@ import Nav from "../components/Nav";
 export const metadata: Metadata = {
   title: "The Owner's Setup: your business, set up to run on AI",
   description:
-    "We build the AI setup we run our own work on, fitted to your business: a folder your assistant reads first, a brief, six roles for your trade and two scheduled jobs. On Claude or GrokBot, in English, Spanish or both.",
+    "We build the AI setup we run our own work on, fitted to your business: a folder your assistant reads first, a brief, six roles for your trade and two scheduled jobs. On Claude or Grok Bot, in English, Spanish or both.",
   robots: { index: false, follow: false },
 };
 
@@ -41,15 +41,15 @@ const BUILD = [
 const TOOLS = [
   [
     "Claude",
-    "For owners who want the AI to run parts of the operation: reading long documents, working from your files, sending reports on a schedule.",
+    "Deep work on your files and documents: long contracts, financials, bid packets, and reports built from them.",
   ],
   [
-    "GrokBot",
-    "For owners who want one assistant to talk to through the day, and the easiest place to start.",
+    "Grok Bot",
+    "Runs your routines on a schedule in the cloud, like a morning brief, even with your laptop closed. Also the easiest place to start.",
   ],
   [
     "Both",
-    "Our own setup. Claude does the work and GrokBot checks it. Each one catches things the other misses.",
+    "Our own setup. Claude does the work and Grok Bot checks it. Each one catches things the other misses.",
   ],
 ];
 
@@ -87,8 +87,8 @@ export default function OwnerSetup() {
           <p className="font-semibold mb-2">Review draft, not linked anywhere, hidden from search.</p>
           <p>
             Open before launch: name; price ($2,500 / $3,500 proposed); credit
-            toward Presence or not; GrokBot scheduled jobs + email/calendar
-            (verify before any claim); support after 30 days for non-Presence
+            toward Presence or not; Grok Bot email/calendar triggers (verify
+            before any claim); plan prices; support after 30 days for non-Presence
             buyers; Spanish page waiting on Gisela.
           </p>
         </div>
@@ -99,14 +99,14 @@ export default function OwnerSetup() {
         <div className="max-w-4xl mx-auto">
           <div className="inline-flex items-center gap-2 text-orange-500 text-xs font-semibold tracking-widest uppercase mb-8">
             <span className="w-6 h-px bg-orange-500" />
-            Claude · GrokBot · English · Español
+            Claude · Grok Bot · English · Español
           </div>
           <h1 className="text-5xl md:text-6xl font-bold leading-[1.05] tracking-tight mb-8">
             The Owner&apos;s{" "}<br />
             <span className="text-orange-500">Setup.</span>
           </h1>
           <p className="text-xl text-[#a3a3a3] leading-relaxed mb-10">
-            Your business, set up to run on AI. We use Claude and GrokBot every
+            Your business, set up to run on AI. We use Claude and Grok Bot every
             day, for our own work and our clients&apos;. This is that system,
             fitted to your business and handed to you to keep.
           </p>
@@ -169,11 +169,11 @@ export default function OwnerSetup() {
         </div>
       </section>
 
-      {/* ── Claude or GrokBot ── */}
+      {/* ── Claude or Grok Bot ── */}
       <section className="py-24 px-6">
         <div className="max-w-4xl mx-auto">
           <h2 className="text-4xl font-bold leading-tight mb-4">
-            Claude or GrokBot?
+            Claude or Grok Bot?
           </h2>
           <p className="text-[#a3a3a3] max-w-2xl mb-12 leading-relaxed">
             We run both, so we recommend whichever fits how you work. You
@@ -192,7 +192,7 @@ export default function OwnerSetup() {
           </div>
           <p className="text-[#a3a3a3] text-lg leading-relaxed mt-10 max-w-3xl">
             What you get is two AIs and a person on everything we build. We
-            write each brief in Claude, then send it to GrokBot to pick apart.
+            write each brief in Claude, then send it to Grok Bot to pick apart.
             Nearly every brief comes back with something worth fixing: a number
             that doesn&apos;t match its source, a gap in the plan, a claim
             nobody can back up. Because they come from different AI companies,
@@ -213,7 +213,8 @@ export default function OwnerSetup() {
           <p className="text-[#a3a3a3] text-lg leading-relaxed mb-16">
             Every role can work in both languages. If your customers write to you
             in Spanish, the review replies, captions and follow-ups go out in
-            Spanish that a native speaker has checked, not a machine translation.
+            Spanish. Every role is set up in native Spanish and checked by a native
+            speaker, not machine translated.
           </p>
           <h2 className="text-3xl font-bold leading-tight mb-6">What this isn&apos;t.</h2>
           <ul className="space-y-4 text-[#a3a3a3] text-lg leading-relaxed">
@@ -223,7 +224,7 @@ export default function OwnerSetup() {
               hiring and anything that goes out under your name stay with you.
             </li>
             <li>
-              Your AI plan is yours, paid directly to Anthropic or GrokBot. We
+              Your AI plan is yours, paid directly to the AI company. We
               don&apos;t resell it.
             </li>
           </ul>
