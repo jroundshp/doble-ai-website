@@ -77,7 +77,7 @@ const WORK = [
     num: "04",
     name: "El espacio de trabajo por debajo",
     lede:
-      "Así se hace el mes. Va incluido en Presence y no se cotiza aparte, porque no es un producto que pudieras operar sin que nosotros hagamos el trabajo encima.",
+      "Así se hace el mes. Va incluido en Presence y no se cotiza aparte.",
     items: [
       ["Memoria persistente", "Tus clientes, tus estándares, la voz de tu marca y las decisiones ya tomadas, guardadas entre sesiones. Nada empieza de cero y nada se vuelve a discutir."],
       ["Flujos de trabajo acumulados", "El método que entrega tu mes se afinó en cada proyecto anterior. Recibes esa experiencia sin pagar la curva de aprendizaje."],
@@ -94,7 +94,7 @@ const faqs = [
   },
   {
     q: "¿El espacio de trabajo con IA se cobra aparte?",
-    a: "No. El espacio de trabajo es la forma en que opera el mes, no algo que se cotiza al lado. Guarda tu negocio, tus estándares y tu voz, y es la razón por la que el trabajo se acumula en lugar de reiniciarse. No existe una versión de Presence sin él ni una versión de él que se venda sola.",
+    a: "No. El espacio de trabajo es la forma en que opera el mes, no algo que se cotiza al lado. Guarda tu negocio, tus estándares y tu voz, y es la razón por la que el trabajo se acumula en lugar de reiniciarse. No existe una versión de Presence sin él. Si prefieres operar tu propio sistema, Tu Sistema Doble cuesta 2.500 dólares, pago único, o 3.500 bilingüe.",
   },
   {
     q: "¿Tengo que comprar primero el Findability Report?",
@@ -272,7 +272,7 @@ export default function DoblePresenceEs() {
           <p className="text-[#a3a3a3] max-w-2xl mb-16 leading-relaxed">
             La construcción va primero porque todo lo demás se publica encima de
             algo. El espacio de trabajo va al final a propósito: viene incluido
-            en Presence y no es un producto que compres al lado.
+            en Presence.
           </p>
 
           <div className="space-y-16">

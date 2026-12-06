@@ -2,13 +2,18 @@ import type { Metadata } from "next";
 import Footer from "../components/Footer";
 import Nav from "../components/Nav";
 
-/* English only until Gisella approves the Spanish twin. When it ships: add
-   hreflang, toggleHref, sitemap entry and the ES homepage card. */
 export const metadata: Metadata = {
   title: "The Owner's Setup: your business, set up to run on AI",
   description:
     "We build the AI setup we run our own work on, fitted to your business: a folder your assistant reads first, a brief, six roles for your trade and two scheduled jobs. On Claude or Grok Bot, in English, Spanish or both.",
-  alternates: { canonical: "/owner-setup" },
+  alternates: {
+    canonical: "/owner-setup",
+    languages: {
+      en: "https://dobleai.com/owner-setup",
+      es: "https://dobleai.com/es/owner-setup",
+      "x-default": "https://dobleai.com/owner-setup",
+    },
+  },
   openGraph: {
     title: "The Owner's Setup | Doble AI",
     description:
@@ -116,7 +121,7 @@ export default function OwnerSetup() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
       />
-      <Nav toggleHref="/es" />
+      <Nav toggleHref="/es/owner-setup" />
 
       {/* ── Hero ── */}
       <section className="pt-32 pb-20 px-6">

@@ -41,15 +41,19 @@ const faqs = [
   },
   {
     q: "¿Qué es el Findability Report?",
-    a: "El diagnóstico completo, y el primero de nuestros 2 productos. Estructura del sitio e indexación, perfil de Google Business, panorama competitivo y cómo responden 4 motores de IA a 5 preguntas reales de compradores, con puntaje sobre 10, entregado por escrito y con las capturas que respaldan cada hallazgo. Cuesta 1.500 dólares, se entrega en 5 a 7 días y te lo acreditamos completo al primer mes de Doble Presence si continúas. Cada revisión que hacemos está publicada en dobleai.com/es/findability-report.",
+    a: "El diagnóstico completo, y el primero de nuestros 3 productos. Estructura del sitio e indexación, perfil de Google Business, panorama competitivo y cómo responden 4 motores de IA a 5 preguntas reales de compradores, con puntaje sobre 10, entregado por escrito y con las capturas que respaldan cada hallazgo. Cuesta 1.500 dólares, se entrega en 5 a 7 días y te lo acreditamos completo al primer mes de Doble Presence si continúas. Cada revisión que hacemos está publicada en dobleai.com/es/findability-report.",
   },
   {
     q: "¿Qué es Doble Presence?",
     a: "El segundo producto, y el que opera cada mes. Construimos o reparamos el sitio y después lo operamos: contenido publicado en español y en inglés como pares reales, no como traducciones; esquema y estructura correctos para que los motores de IA puedan leerte; y monitoreo que detecta lo que se rompe antes que tus clientes. Por debajo corre un espacio de trabajo con IA que aprende tu negocio, y ese espacio es la forma en que opera el mes, no una cotización aparte. Desde 2.500 dólares al mes en inglés y 3.500 bilingüe.",
   },
   {
+    q: "¿Qué es Tu Sistema Doble?",
+    a: "Es tu negocio, preparado para trabajar con IA, en Claude o en Grok Bot. Incluye una carpeta que tu asistente lee antes de hacer cualquier cosa, unas instrucciones que le explican cómo trabajas, seis funciones elegidas para tu tipo de negocio, dos tareas programadas, una hora de capacitación y una revisión a los 30 días. Cuesta 2.500 dólares, pago único, o 3.500 bilingüe, y va incluido en Doble Presence. Todo está en dobleai.com/es/owner-setup.",
+  },
+  {
     q: "¿Cuánto cuesta?",
-    a: "El Findability Report cuesta 1.500 dólares y te lo acreditamos completo al primer mes si continúas. Doble Presence empieza en 2.500 dólares al mes en inglés y 3.500 bilingüe, y se ajusta a tu negocio. El espacio de trabajo con IA que construimos para operar tu mes va incluido en Presence, no se cotiza aparte. Los precios son fijos y se dicen desde el principio. No cobramos por hora.",
+    a: "El Findability Report cuesta 1.500 dólares y te lo acreditamos completo al primer mes si continúas. Doble Presence empieza en 2.500 dólares al mes en inglés y 3.500 bilingüe, y se ajusta a tu negocio. El espacio de trabajo con IA que construimos para operar tu mes va incluido en Presence, no se cotiza aparte. Tu Sistema Doble cuesta 2.500 dólares, pago único, o 3.500 bilingüe. Los precios son fijos y se dicen desde el principio. No cobramos por hora.",
   },
   {
     q: "¿LUCI se compra por separado?",
@@ -227,6 +231,14 @@ function Services() {
       href: "/es/doble-presence",
       linkLabel: "Mira qué trae el mes →",
     },
+    {
+      num: "03",
+      name: "Tu Sistema Doble",
+      desc: "Tu negocio, preparado para trabajar con IA, en Claude o en Grok Bot. Una carpeta que tu asistente lee antes de hacer cualquier cosa, unas instrucciones que le explican cómo trabajas, seis funciones elegidas para tu tipo de negocio y dos tareas programadas. Con una hora de capacitación y una revisión a los 30 días. Todos los archivos son tuyos.",
+      detail: "2.500 dólares, pago único · 3.500 bilingüe · Incluido en Presence",
+      href: "/es/owner-setup",
+      linkLabel: "Mira lo que construimos →",
+    },
   ];
 
   return (
@@ -238,14 +250,14 @@ function Services() {
         </div>
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
           <h2 className="text-4xl font-bold leading-tight max-w-lg">
-            Dos productos. Un resultado claro.
+            Tres productos. Un resultado claro.
           </h2>
           <p className="text-[#a3a3a3] max-w-sm">
             Empieza con un diagnóstico gratuito. Los precios son fijos y se dicen
             desde el principio, nunca por hora.
           </p>
         </div>
-        <div className="grid md:grid-cols-2 gap-4">
+        <div className="grid lg:grid-cols-3 gap-4">
           {services.map((s) => (
             <div
               key={s.num}

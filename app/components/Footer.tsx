@@ -8,6 +8,8 @@ const FOOTER_LABELS = {
     findability: "/findability-report",
     report: "Findability Report",
     presenceHref: "/doble-presence",
+    setupHref: "/owner-setup",
+    setup: "Owner's Setup",
     presence: "Doble Presence",
     blogHref: "/blog",
     translation: "Translation",
@@ -25,6 +27,8 @@ const FOOTER_LABELS = {
     findability: "/es/findability-report",
     report: "Findability Report",
     presenceHref: "/es/doble-presence",
+    setupHref: "/es/owner-setup",
+    setup: "Tu Sistema Doble",
     presence: "Doble Presence",
     blogHref: "/es/blog",
     translation: "Traducción",
@@ -51,10 +55,8 @@ export default function Footer({ lang = "en" }: { lang?: "en" | "es" }) {
           <a href={`${t.base}#work`} className="hover:text-white transition-colors">{t.work}</a>
           <a href={t.findability} className="hover:text-white transition-colors">{t.report}</a>
           <a href={t.presenceHref} className="hover:text-white transition-colors">{t.presence}</a>
-          {/* English-only pages stay out of the Spanish footer until they have twins */}
-          {lang === "en" && (
-            <a href="/owner-setup" className="hover:text-white transition-colors">Owner&apos;s Setup</a>
-          )}
+          <a href={t.setupHref} className="hover:text-white transition-colors">{t.setup}</a>
+          {/* Translation is still English-only; it stays out until it has a twin */}
           {lang === "en" && (
             <a href="/translation" className="hover:text-white transition-colors">{t.translation}</a>
           )}
