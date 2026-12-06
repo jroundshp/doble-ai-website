@@ -51,7 +51,10 @@ export default function Footer({ lang = "en" }: { lang?: "en" | "es" }) {
           <a href={`${t.base}#work`} className="hover:text-white transition-colors">{t.work}</a>
           <a href={t.findability} className="hover:text-white transition-colors">{t.report}</a>
           <a href={t.presenceHref} className="hover:text-white transition-colors">{t.presence}</a>
-          {/* Translation is still English-only; it stays out until it has a twin */}
+          {/* English-only pages stay out of the Spanish footer until they have twins */}
+          {lang === "en" && (
+            <a href="/owner-setup" className="hover:text-white transition-colors">Owner&apos;s Setup</a>
+          )}
           {lang === "en" && (
             <a href="/translation" className="hover:text-white transition-colors">{t.translation}</a>
           )}

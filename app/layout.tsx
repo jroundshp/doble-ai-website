@@ -92,6 +92,20 @@ const organizationSchema = {
             unitCode: "MON",
           },
         },
+        {
+          "@type": "Offer",
+          name: "The Owner's Setup",
+          url: "https://dobleai.com/owner-setup",
+          description:
+            "One-time AI setup on Claude or Grok Bot for owners who run it themselves: business folder, brief, six roles, two scheduled jobs, training and a 30-day check-in. $2,500 in one language, $3,500 bilingual. Included in Doble Presence.",
+          priceCurrency: "USD",
+          priceSpecification: {
+            "@type": "PriceSpecification",
+            minPrice: "2500",
+            maxPrice: "3500",
+            priceCurrency: "USD",
+          },
+        },
       ],
       founder: [
         {

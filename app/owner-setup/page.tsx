@@ -2,17 +2,20 @@ import type { Metadata } from "next";
 import Footer from "../components/Footer";
 import Nav from "../components/Nav";
 
-/* ── REVIEW PAGE (2026-12-06) ──
-   Live for John to review on site. noindex, not in sitemap.ts, not linked from
-   Nav, homepage, llms.txt or the pricing lockstep places. Before launch: remove
-   the review banner, drop robots noindex, add to sitemap, put the price in all
-   four lockstep places, and ship the ES twin once Gisela approves it
-   (draft: ~/Desktop/Claude/doble-owner-setup/02-offer-page-ES.md). */
+/* English only until Gisella approves the Spanish twin. When it ships: add
+   hreflang, toggleHref, sitemap entry and the ES homepage card. */
 export const metadata: Metadata = {
   title: "The Owner's Setup: your business, set up to run on AI",
   description:
     "We build the AI setup we run our own work on, fitted to your business: a folder your assistant reads first, a brief, six roles for your trade and two scheduled jobs. On Claude or Grok Bot, in English, Spanish or both.",
-  robots: { index: false, follow: false },
+  alternates: { canonical: "/owner-setup" },
+  openGraph: {
+    title: "The Owner's Setup | Doble AI",
+    description:
+      "Your business, set up to run on AI. On Claude or Grok Bot, in English, Spanish or both. $2,500 one time, $3,500 bilingual.",
+    url: "https://dobleai.com/owner-setup",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "The Owner's Setup by Doble AI" }],
+  },
 };
 
 const BUILD = [
@@ -30,7 +33,7 @@ const BUILD = [
   ],
   [
     "Two jobs that run on a schedule",
-    "A morning brief before you open, or a report in your inbox at 6 a.m. every Monday. One contractor we work with is set up to get a scan of every new public bid in their state that way.",
+    "A morning brief before you open, or a report in your inbox at 6 a.m. every Monday. One contractor we work with is set up to get a scan of new public bids in their state that way.",
   ],
   [
     "One hour of training, then a check-in at 30 days",
@@ -64,7 +67,7 @@ const faqs = [
   },
   {
     q: "Can I do this myself?",
-    a: "Yes. Some owners build it themselves; others would rather spend that time on the business. Either way, the call is a good place to find out which you are.",
+    a: "Yes, if you have the time and like this kind of work. Start with the folder, because everything else reads from it.",
   },
   {
     q: "Who sees my information?",
@@ -76,26 +79,47 @@ const faqs = [
   },
 ];
 
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://dobleai.com/owner-setup#service",
+      name: "The Owner's Setup",
+      serviceType: "AI setup for small businesses",
+      provider: { "@id": "https://dobleai.com/#organization" },
+      url: "https://dobleai.com/owner-setup",
+      description:
+        "A one-time AI setup on Claude or Grok Bot: a business folder, a brief, six roles for the owner's trade, two scheduled jobs, one hour of training and a 30-day check-in. The owner keeps every file.",
+      offers: [
+        { "@type": "Offer", name: "One language", price: "2500", priceCurrency: "USD" },
+        { "@type": "Offer", name: "Bilingual", price: "3500", priceCurrency: "USD" },
+      ],
+      availableLanguage: ["English", "Spanish"],
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://dobleai.com/owner-setup#faq",
+      mainEntity: faqs.map(({ q, a }) => ({
+        "@type": "Question",
+        name: q,
+        acceptedAnswer: { "@type": "Answer", text: a },
+      })),
+    },
+  ],
+};
+
 export default function OwnerSetup() {
   return (
     <main className="min-h-screen bg-[#0a0a0a] text-[#f5f5f5]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+      />
       <Nav toggleHref="/es" />
 
-      {/* ── Review banner (remove before launch) ── */}
-      <div className="pt-24 px-6">
-        <div className="max-w-4xl mx-auto bg-yellow-400/10 border border-yellow-400/40 text-yellow-200 rounded-xl px-6 py-5 text-sm leading-relaxed">
-          <p className="font-semibold mb-2">Review draft, not linked anywhere, hidden from search.</p>
-          <p>
-            Open before launch: name; price ($2,500 / $3,500 proposed); credit
-            toward Presence or not; Grok Bot email/calendar triggers (verify
-            before any claim); plan prices; support after 30 days for non-Presence
-            buyers; Spanish page waiting on Gisela.
-          </p>
-        </div>
-      </div>
-
       {/* ── Hero ── */}
-      <section className="pt-16 pb-20 px-6">
+      <section className="pt-32 pb-20 px-6">
         <div className="max-w-4xl mx-auto">
           <div className="inline-flex items-center gap-2 text-orange-500 text-xs font-semibold tracking-widest uppercase mb-8">
             <span className="w-6 h-px bg-orange-500" />
@@ -163,8 +187,8 @@ export default function OwnerSetup() {
             ))}
           </div>
           <p className="text-[#a3a3a3] leading-relaxed mt-8">
-            You own every file. If you stop working with us, the setup keeps
-            working.
+            You own every file. If you stop working with us, the setup stays in
+            your account.
           </p>
         </div>
       </section>
@@ -199,7 +223,7 @@ export default function OwnerSetup() {
             they rarely miss the same thing. Then one of us reads it before we
             hand it to you, and Gisella, a native Spanish speaker, checks
             anything in Spanish. Mistakes get caught before they reach a
-            customer, and the final product is better for it.
+            customer.
           </p>
         </div>
       </section>
@@ -218,7 +242,7 @@ export default function OwnerSetup() {
           </p>
           <h2 className="text-3xl font-bold leading-tight mb-6">What this isn&apos;t.</h2>
           <ul className="space-y-4 text-[#a3a3a3] text-lg leading-relaxed">
-            <li>It isn&apos;t a prompt pack. It&apos;s one business, yours, set up properly.</li>
+            <li>It isn&apos;t a prompt pack. We build it around your business, with your prices and your customers in it.</li>
             <li>
               It won&apos;t pick your customers or make your decisions. Pricing,
               hiring and anything that goes out under your name stay with you.

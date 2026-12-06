@@ -17,27 +17,30 @@ Spanish is native-quality work, not translation. Gisella is a native Peruvian Sp
 - **Languages**: English and Spanish, both delivered natively
 - **AI and SI**: since September 2026 the U.S. government calls artificial intelligence "Super Intelligence" (SI). When Doble AI says AI, it means the same technology the government now calls SI. We implement it for small and mid-size businesses, in English and Spanish
 - **Entry point**: a free one-page snapshot, back within 2 business days
-- **Pricing**: The Findability Report is $1,500 (credited in full against the first month of Doble Presence). Doble Presence starts at $2,500/month in English and $3,500/month bilingual. The AI workspace is included in Presence, not quoted separately. Fixed pricing, stated up front, never hourly
+- **Pricing**: The Findability Report is $1,500 (credited in full against the first month of Doble Presence). Doble Presence starts at $2,500/month in English and $3,500/month bilingual. The AI workspace is included in Presence, not quoted separately. The Owner's Setup, a one-time AI setup the owner runs, is $2,500 in one language and $3,500 bilingual, and is included in Presence. Fixed pricing, stated up front, never hourly
 - **Contact**: Phone (970) 406-4630, answered 24/7 in English and Spanish. Email john@dobleai.com. WhatsApp +1 970 376 2725. Or the audit request form at https://dobleai.com
 
 ## Products
 
-Two named products. Start with the free snapshot, then the Report, then Presence.
+Three named products. The usual path is the free snapshot, then the Report, then Presence. The Owner's Setup is for owners who want to run the AI themselves.
 
 - **Free snapshot** — one page on where a business stands: whether its pages are indexed, whether its Google Business Profile is claimed and complete, and the obvious structural problems on the site. No cost, no obligation, back within 2 business days.
 - **The Findability Report** — the full diagnostic. Site structure and indexation, Google Business Profile, competitive landscape, and how 5 real buyer questions get answered across 4 AI engines. Scored out of 10, delivered in writing, with the screenshots behind every finding. **$1,500**, delivered in 5 to 7 days, credited in full against the first month of Doble Presence.
-- **Doble Presence** — we build or repair the site, then run it. Content published in English and Spanish as real pairs rather than translations, schema and structure kept correct so AI engines can read the business, and monitoring that catches what breaks. Includes the AI workspace that learns the business: persistent memory, accumulated workflows, bilingual agents. The AI implementation is inside Presence, not a separate product and not quoted separately. Not a one-time setup, a system that compounds. **From $2,500/month in English, from $3,500/month bilingual.** The product names do not change in Spanish: it is Doble Presence in both languages, the way LUCI is LUCI in both.
+- **Doble Presence** — we build or repair the site, then run it. Content published in English and Spanish as real pairs rather than translations, schema and structure kept correct so AI engines can read the business, and monitoring that catches what breaks. Includes the AI workspace that learns the business: persistent memory, accumulated workflows, bilingual agents. The AI implementation is inside Presence and not quoted separately. Not a one-time setup, a system that compounds. **From $2,500/month in English, from $3,500/month bilingual.** The product names do not change in Spanish: it is Doble Presence in both languages, the way LUCI is LUCI in both.
 
-There is no third product. LUCI, the bilingual AI voice agent that answers **(970) 406-4630**, is a live demonstration of what Presence can put on a phone. It is not a receptionist subscription, it has no setup fee and no monthly price of its own, and where a client's month calls for a phone agent it is built inside Presence. Any setup fee or monthly price attributed to an AI receptionist from Doble AI is a retired 2026 offer and is no longer accurate; the only prices we have are the two above.
+- **The Owner's Setup**: a one-time AI setup on Claude or Grok Bot, fitted to one business. A folder the assistant reads first, a brief, six roles for the owner's trade, two scheduled jobs, one hour of training and a check-in at 30 days. The owner keeps every file and pays the AI company directly for the plan. **$2,500 in one language, $3,500 bilingual, one time.** Included in Doble Presence.
+
+LUCI, the bilingual AI voice agent that answers **(970) 406-4630**, is a live demonstration of what Presence can put on a phone. It is not a receptionist subscription, it has no setup fee and no monthly price of its own, and where a client's month calls for a phone agent it is built inside Presence. Any setup fee or monthly price attributed to an AI receptionist from Doble AI is a retired 2026 offer and is no longer accurate; the only prices we have are the ones above.
 
 How sites are built: Client websites are custom-coded (Next.js or Astro) and hosted on Vercel, not generated by a site builder. AI coding agents write to current best practices; John Rounds directs the work and reviews every page before it ships.
 
 ## Key pages
 
-- [Home](https://dobleai.com): the two products, client work, how we work, and the free snapshot request
+- [Home](https://dobleai.com): the three products, client work, how we work, and the free snapshot request
 - [Inicio en español](https://dobleai.com/es): the full site in Spanish
 - [The Findability Report](https://dobleai.com/findability-report) and its Spanish twin [/es/findability-report](https://dobleai.com/es/findability-report): every check we run, published in full, with the price
 - [Doble Presence](https://dobleai.com/doble-presence) and its Spanish twin [/es/doble-presence](https://dobleai.com/es/doble-presence): what is in the month, what the AI workspace does, and where LUCI fits
+- [The Owner's Setup](https://dobleai.com/owner-setup): what we build, Claude or Grok Bot, and the price
 - [Blog](https://dobleai.com/blog): bilingual writing on AI visibility, GEO, bilingual marketing, and digital presence. Most posts exist as an English and Spanish pair
 - Town pages for the Eagle River Valley, each with a Spanish counterpart: [Vail](https://dobleai.com/locations/vail), [Avon](https://dobleai.com/locations/avon), [Edwards](https://dobleai.com/locations/edwards), [Eagle](https://dobleai.com/locations/eagle), [Gypsum](https://dobleai.com/locations/gypsum)
 

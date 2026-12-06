@@ -24,15 +24,19 @@ const faqs = [
   },
   {
     q: "What is the Findability Report?",
-    a: "The full diagnostic, and the first of our two products. Site structure and indexation, Google Business Profile, competitive landscape, and how five real buyer questions get answered across four AI engines, scored out of ten and delivered in writing with the screenshots behind every finding. It is $1,500, delivered in 5 to 7 days, and credited in full against your first month of Doble Presence if you continue. Every check we run is published at dobleai.com/findability-report.",
+    a: "The full diagnostic, and the first of our three products. Site structure and indexation, Google Business Profile, competitive landscape, and how five real buyer questions get answered across four AI engines, scored out of ten and delivered in writing with the screenshots behind every finding. It is $1,500, delivered in 5 to 7 days, and credited in full against your first month of Doble Presence if you continue. Every check we run is published at dobleai.com/findability-report.",
   },
   {
     q: "What is Doble Presence?",
     a: "The second product, and the one that runs every month. We build or repair the site, then run it: content published in English and Spanish as real pairs rather than translations, schema and structure kept correct so AI engines can read you, and monitoring that catches what breaks before your customers do. Underneath it runs an AI workspace that learns your business, and that workspace is how the month runs rather than a separate quote. From $2,500 a month in English and $3,500 a month bilingual.",
   },
   {
+    q: "What is the Owner's Setup?",
+    a: "A one-time AI setup for owners who want to run it themselves, on Claude or Grok Bot. We build a folder your assistant reads first, a brief, six roles for your trade and two scheduled jobs, then train you for an hour and check in at 30 days. It is $2,500 in one language and $3,500 bilingual, and it is included in Doble Presence. Details are at dobleai.com/owner-setup.",
+  },
+  {
     q: "How much does this cost?",
-    a: "The Findability Report is $1,500, credited in full against your first month if you continue. Doble Presence starts at $2,500 a month in English and $3,500 a month bilingual, and is scoped to your business. The AI workspace we build to run your month is part of Presence, not a separate quote. Pricing is fixed and stated up front. We do not bill hourly.",
+    a: "The Findability Report is $1,500, credited in full against your first month if you continue. Doble Presence starts at $2,500 a month in English and $3,500 a month bilingual, and is scoped to your business. The AI workspace we build to run your month is part of Presence, not a separate quote. If you want a setup you run yourself, the Owner's Setup is $2,500 one time, or $3,500 bilingual. Pricing is fixed and stated up front. We do not bill hourly.",
   },
   {
     q: "Is LUCI something I buy separately?",
@@ -206,6 +210,14 @@ function Services() {
       href: "/doble-presence",
       linkLabel: "See what is in the month →",
     },
+    {
+      num: "03",
+      name: "The Owner's Setup",
+      desc: "For owners who want to run the AI themselves. We set up Claude or Grok Bot around your business: a folder it reads first, a brief, six roles for your trade and two jobs that run on a schedule. Then an hour of training and a check-in at 30 days. You keep every file.",
+      detail: "$2,500 one time · $3,500 bilingual · Included in Presence",
+      href: "/owner-setup",
+      linkLabel: "See what we build →",
+    },
   ];
 
   return (
@@ -217,14 +229,13 @@ function Services() {
         </div>
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
           <h2 className="text-4xl font-bold leading-tight max-w-lg">
-            Two products. One clear outcome.
+            Three products, priced up front.
           </h2>
           <p className="text-[#a3a3a3] max-w-sm">
-            Start with a free snapshot. Pricing is fixed and stated up front,
-            never hourly.
+            Start with a free snapshot. Pricing is fixed, never hourly.
           </p>
         </div>
-        <div className="grid md:grid-cols-2 gap-4">
+        <div className="grid lg:grid-cols-3 gap-4">
           {services.map((s) => (
             <div
               key={s.num}

@@ -74,7 +74,7 @@ const WORK = [
     num: "04",
     name: "The workspace underneath",
     lede:
-      "This is how the month gets done. It is included in Presence and it is not quoted separately, because it is not a product you could run without us doing the work on top of it.",
+      "This is how the month gets done. It is included in Presence and it is not quoted separately. Here, we run it for you.",
     items: [
       ["Persistent memory", "Your clients, your standards, your brand voice, and the decisions already made, held between sessions. Nothing starts from zero and nothing gets re-litigated."],
       ["Accumulated workflows", "The playbook that ships your month has been sharpened on every build before it. You get that experience without paying for the ramp-up."],
@@ -91,7 +91,7 @@ const faqs = [
   },
   {
     q: "Is the AI workspace a separate line item?",
-    a: "No. The workspace is how the month runs, not something quoted next to it. It holds your business, your standards, and your voice, and it is why the work compounds instead of restarting. There is no version of Presence without it and no version of it sold on its own.",
+    a: "No. The workspace is how the month runs, not something quoted next to it. It holds your business, your standards, and your voice, and it is why the work compounds instead of restarting. There is no version of Presence without it. If you would rather run a setup yourself, the Owner's Setup is a one-time build at $2,500, or $3,500 bilingual, and Presence clients already have it included.",
   },
   {
     q: "Do I have to buy the Findability Report first?",
@@ -266,7 +266,7 @@ export default function DoblePresence() {
           <p className="text-[#a3a3a3] max-w-2xl mb-16 leading-relaxed">
             The build comes first because everything after it is publishing onto
             something. The workspace is listed last on purpose: it is included in
-            Presence, and it is not a product you buy beside it.
+            Presence, so you don&apos;t buy it on top.
           </p>
 
           <div className="space-y-16">
