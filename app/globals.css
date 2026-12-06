@@ -88,3 +88,10 @@ body {
   margin-left: 0;
   font-size: 1.0625rem;
 }
+
+/* Buttons inside posts (CTA / CTAes) must not inherit the orange link color. */
+.prose-doble a.bg-orange-500,
+.prose-doble a.bg-orange-500:hover {
+  color: #fff;
+  text-decoration: none;
+}
