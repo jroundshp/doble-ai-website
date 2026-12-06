@@ -31,6 +31,7 @@ const CTA = () => (
     <a
       href="/#contact"
       className="inline-block bg-orange-500 hover:bg-orange-400 text-white font-semibold px-8 py-3 rounded-full transition-colors"
+      style={{ color: "#fff", textDecoration: "none" }}
     >
       Request your free snapshot
     </a>
@@ -50,6 +51,7 @@ const CTAes = () => (
     <a
       href="/#contact"
       className="inline-block bg-orange-500 hover:bg-orange-400 text-white font-semibold px-8 py-3 rounded-full transition-colors"
+      style={{ color: "#fff", textDecoration: "none" }}
     >
       Solicita tu diagnóstico gratuito
     </a>
