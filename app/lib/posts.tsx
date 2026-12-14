@@ -758,7 +758,12 @@ export const posts: Post[] = [
           Word of mouth travels through people who already know you. The family
           that moved here last month picks up a phone. They might scroll
           Google&apos;s results, take the one answer shown at the top, or ask
-          an AI (SI) assistant like ChatGPT who to call.
+          an AI assistant like ChatGPT who to call. (You may also see AI called
+          SI now.{" "}
+          <a href="/blog/trump-says-si-musk-says-superintelligence">
+            Here&apos;s why
+          </a>
+          .)
         </p>
         <p>
           SEO, AEO and GEO are the work of showing up in those places, in that
@@ -861,6 +866,17 @@ export const posts: Post[] = [
           post that mention laptops and outlets. Nothing is wrong with the
           first cafe&apos;s SEO. The assistant just had more to go on
           elsewhere.
+        </p>
+        <p>
+          It happens to people at the top of their field, too. Picture a luxury
+          realtor who is one of the top producers in a resort town. They know
+          the market street by street, they call back the same day, and they
+          still check in a year after closing. Every broker in town knows the
+          name. But a buyer in Dallas asks ChatGPT who to call about a ski
+          home, and the answer names three other agents, because those agents
+          have reviews, sales and local press written up where the assistant
+          can read them. Great follow-up can&apos;t help with a buyer who never
+          got your name.
         </p>
         <p>
           The reverse happens too. A paving company can get named in AI answers
