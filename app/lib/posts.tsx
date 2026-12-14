@@ -882,10 +882,23 @@ export const posts: Post[] = [
           <a href="/blog/geo-vs-seo">GEO vs. SEO</a>.
         </p>
 
-        <img
-          src="/colorado-peak-dirt-road.jpg"
-          alt="Snow-capped Colorado peak above a high-country dirt road, the kind of mountain town market where small businesses compete in Google results and in AI answers"
-        />
+        <div className="my-10 grid grid-cols-1 gap-4 sm:grid-cols-3">
+          <img
+            src="/driveway-sealed-cracks.jpg"
+            alt="Asphalt driveway with freshly sealed cracks in front of a home garage"
+            style={{ width: "100%", borderRadius: "12px", margin: 0 }}
+          />
+          <img
+            src="/dryer-repair-bench.jpg"
+            alt="Technician working on a dryer motor beside the dryer drum housing"
+            style={{ width: "100%", borderRadius: "12px", margin: 0 }}
+          />
+          <img
+            src="/coffee-shop-storefront.jpg"
+            alt="Ellicottville Coffee Co storefront with an orange chairlift bench, cafe tables and fall flowers"
+            style={{ width: "100%", borderRadius: "12px", margin: 0 }}
+          />
+        </div>
 
         <h2>Can you show up in one place and be missing from another?</h2>
         <p>
@@ -1117,10 +1130,23 @@ export const posts: Post[] = [
           <a href="/blog/geo-vs-seo-espanol">GEO vs. SEO</a>.
         </p>
 
-        <img
-          src="/colorado-peak-dirt-road.jpg"
-          alt="Pico nevado de Colorado detrás de un camino de tierra, en el tipo de pueblo de montaña donde los negocios pequeños compiten en Google y en las respuestas de IA"
-        />
+        <div className="my-10 grid grid-cols-1 gap-4 sm:grid-cols-3">
+          <img
+            src="/driveway-sealed-cracks.jpg"
+            alt="Entrada de asfalto con grietas recién selladas frente a la cochera de una casa"
+            style={{ width: "100%", borderRadius: "12px", margin: 0 }}
+          />
+          <img
+            src="/dryer-repair-bench.jpg"
+            alt="Técnico trabajando en el motor de una secadora junto a la carcasa del tambor"
+            style={{ width: "100%", borderRadius: "12px", margin: 0 }}
+          />
+          <img
+            src="/coffee-shop-storefront.jpg"
+            alt="Fachada de Ellicottville Coffee Co con una silla de telesilla naranja, mesas y flores de otoño"
+            style={{ width: "100%", borderRadius: "12px", margin: 0 }}
+          />
+        </div>
 
         <h2>¿Puedes aparecer en un lugar y no en otro?</h2>
         <p>
