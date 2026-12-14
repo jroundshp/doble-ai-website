@@ -675,7 +675,245 @@ const ownerGuideFaqES = [
   },
 ];
 
+const seoAeoGeoFaqEN = [
+  {
+    q: "Are SEO, AEO and GEO the same thing?",
+    a: "They share a foundation: a site machines can read, and pages that answer what customers ask. They aim at different places, though. SEO is about ranking in Google's list of links, AEO is about being the direct answer in a snippet, a voice reply or an AI Overview, and GEO is about getting named and cited when AI assistants like ChatGPT, Perplexity, Gemini and Grok write a recommendation.",
+  },
+  {
+    q: "What does AEO stand for?",
+    a: "AEO stands for answer engine optimization. It is the work of making your page the answer a search engine shows directly, such as a featured snippet, a voice assistant reply, or the answer inside a Google AI Overview.",
+  },
+  {
+    q: "Do I still need SEO if customers are asking AI?",
+    a: "Yes. Plenty of customers still search Google and click a result, and AI answers often draw on pages that search engines already index. SEO is the base. It just doesn't cover every place a customer now looks.",
+  },
+  {
+    q: "Will adding an FAQ and schema get my business cited by AI?",
+    a: "They help machines read and quote your pages, and they are worth having. They are closer to a minimum than to the thing that gets you named. When assistants recommend a business, they lean on what other sources say about it, such as reviews, directories, chamber listings and local press.",
+  },
+  {
+    q: "How can a small business get mentioned by other sites?",
+    a: "Ask happy customers for reviews, and ask them to say what you did and where. Get listed with your local chamber and the directories people in your town use. Sponsor a local event, join a trail or town association, or give the local paper a story. Keep your name, address and phone identical everywhere so all of those mentions point to the same business.",
+  },
+  {
+    q: "How do I check whether AI assistants recommend my business?",
+    a: "Ask ChatGPT, Perplexity, Gemini and Grok the questions a customer would ask, like who does your service in your town. Write down who gets named and which sources the answer cites. Then search the same thing on Google and note whether you show up in the links, the map results or an AI Overview.",
+  },
+];
+
 export const posts: Post[] = [
+  {
+    slug: "seo-vs-aeo-vs-geo",
+    faq: seoAeoGeoFaqEN,
+    title: "You did everything right except the digital setup: SEO, AEO and GEO explained",
+    excerpt:
+      "Driveway repair, washers and dryers, a cafe: you spent the money and do great work. Here's how SEO, AEO and GEO get you found.",
+    date: "December 14, 2026",
+    dateISO: "2026-12-14",
+    category: "Digital Strategy",
+    readTime: "6 min read",
+    coverImage: "/gore-creek-bridge-vail.jpg",
+    coverAlt:
+      "A pedestrian bridge over Gore Creek in Vail, Colorado, in the Eagle River Valley where Doble AI works with small local businesses on SEO, AEO and GEO",
+    keywords:
+      "SEO vs AEO vs GEO, AEO answer engine optimization, generative engine optimization, GEO vs SEO, AI Overviews, get cited by ChatGPT, small business AI search visibility, local business SEO Colorado mountain towns",
+    content: (
+      <>
+        <p>
+          In most cases, the time, effort and expense you put into your
+          business is substantial. If you repair driveways, you bought a
+          truck, a trailer, a roller and a hot box before you patched your
+          first crack. If you sell and service washers and dryers, you&apos;re
+          paying for a showroom, a van and a floor full of machines. A cafe has
+          rent, an espresso machine, tables, and a POS system that bills you
+          whether you&apos;re busy or not. And none of that counts the early
+          mornings, or the Sundays spent on the books.
+        </p>
+        <p>
+          And then you have to deliver on your promise, every day. You do. The
+          driveway holds up through the winter. The dryer runs again the same
+          afternoon. The cafe opens on time and the coffee is as good on
+          Tuesday as it was on Saturday. The customers you have would tell
+          anyone so.
+        </p>
+        <p>
+          But to do all that and not have anyone else in your market know about
+          you, or not show up at the top of the list when they go looking, is a
+          huge miss.
+        </p>
+        <p>
+          You did everything right except the proper digital setup. We think
+          that usually comes down to not having a plan for it. You had one for
+          the equipment and the opening date. If someone asked how a stranger
+          in your town would find you this week, could you tell them? It&apos;s
+          easy to overlook. The landlord sends an invoice and so does the
+          equipment dealer, but nobody bills you for the homeowner with a dead
+          dryer who searched, didn&apos;t see your name, and called the other
+          shop.
+        </p>
+
+        <h2>Why do SEO, AEO and GEO matter for a small business?</h2>
+        <p>
+          Word of mouth travels through people who already know you. The family
+          that moved here last month picks up a phone. They might scroll
+          Google&apos;s results, take the one answer shown at the top, or ask
+          an AI (SI) assistant like ChatGPT who to call.
+        </p>
+        <p>
+          SEO, AEO and GEO are the work of showing up in those places, in that
+          order. You&apos;ll hear that they&apos;re all the same thing. They
+          do share a foundation, but each one is trying to win something
+          different, and that decides where your time and money should go.
+        </p>
+
+        <h2>What do SEO, AEO and GEO have in common?</h2>
+        <p>
+          All three need a site that search engines and AI tools can read.
+          They need pages that answer the questions customers ask, in the
+          words they use, and business details that match everywhere they
+          appear: your name, address, phone and services.
+        </p>
+        <p>
+          Skip that and none of the three works well. A cafe whose menu is
+          only a photo, or an appliance shop whose phone number is different on
+          Google and on Yelp, has a problem no amount of newer optimization
+          fixes. Where the three split is the target.
+        </p>
+
+        <h2>What is SEO trying to win?</h2>
+        <p>
+          SEO, search engine optimization, is about ranking in Google&apos;s
+          list of results, the blue links, plus the map results that sit above
+          them for local searches.
+        </p>
+        <p>
+          Say a homeowner in Eagle has a driveway that cracked over the winter
+          and types &ldquo;driveway asphalt repair Eagle.&rdquo; The scoreboard
+          is position. If your paving company comes up near the top, SEO did
+          its job. Links from other sites pointing to yours still count for a
+          lot there, along with pages that match the searches people type and a
+          site Google can crawl and index. A page about driveway repair, with
+          the towns you cover and photos of finished jobs, gives Google more to
+          match than a home page that only says &ldquo;paving.&rdquo;
+        </p>
+
+        <h2>What is AEO trying to win?</h2>
+        <p>
+          If you have asked Siri or Google Assistant a question and heard one
+          answer read back, you have met AEO. Answer engine optimization is
+          about being that direct answer. It can be the featured snippet Google
+          lifts to the top of the page, the reply a voice assistant reads out,
+          or the answer inside a Google AI Overview.
+        </p>
+        <p>
+          Think of someone standing over a wet load asking &ldquo;why is my
+          dryer running but not heating?&rdquo; They read or hear an answer,
+          and it either came from you or from someone else. They may never open
+          your site. But an appliance shop that puts that question in a heading
+          and answers it plainly in the next sentence or two is easier to
+          quote, and its name can be there when the fix turns out to need a
+          technician. We wrote in August about why{" "}
+          <a href="/blog/you-dont-rank-into-an-ai-overview">
+            you get selected for an AI Overview rather than ranking into one
+          </a>
+          .
+        </p>
+
+        <h2>What is GEO trying to win?</h2>
+        <p>
+          With GEO, generative engine optimization, the goal is getting named
+          and cited when ChatGPT, Perplexity, Gemini or Grok writes an answer.
+          Someone asks &ldquo;where can I get a good coffee and work for an
+          hour in Eagle?&rdquo; and the assistant names a few cafes and often
+          links the sources it used.
+        </p>
+        <p>
+          Your own site matters here, but the assistant is also reading what
+          other people say about you. When we map which sources AI answers
+          cite, they are often not the business&apos;s own website. They are
+          reviews, local directories, chamber listings and the occasional local
+          news story. That is why, in our own work, mentions rank highest among
+          the GEO signals we look at.
+        </p>
+        <p>
+          FAQ sections and schema markup still belong on your site. They help
+          a machine understand your pages and quote them correctly. Think of
+          them as the floor: without them your pages are harder to read, and
+          with them you have done what any careful site does. They are not
+          what gets an assistant to recommend you over the shop down the
+          road. Other people saying your name does more of that work. We
+          covered the broader GEO picture in April in{" "}
+          <a href="/blog/geo-vs-seo">GEO vs. SEO</a>.
+        </p>
+
+        <img
+          src="/colorado-peak-dirt-road.jpg"
+          alt="Snow-capped Colorado peak above a high-country dirt road, the kind of mountain town market where small businesses compete in Google results and in AI answers"
+        />
+
+        <h2>Can you show up in one place and be missing from another?</h2>
+        <p>
+          Yes. Picture a cafe in Eagle that ranks well on Google for its own
+          name and for &ldquo;coffee Eagle.&rdquo; Ask an assistant that same
+          question about working for an hour, and it may name two cafes in a
+          neighboring town, because those two have reviews and a local blog
+          post that mention laptops and outlets. Nothing is wrong with the
+          first cafe&apos;s SEO. The assistant just had more to go on
+          elsewhere.
+        </p>
+        <p>
+          The reverse happens too. A paving company can get named in AI answers
+          because the local paper wrote about it, and still sit on page two of
+          Google because its site is slow or thin.
+        </p>
+        <p>
+          That doesn&apos;t mean you need three websites, and you shouldn&apos;t
+          pay three vendors for three separate projects. One clear site serves
+          all three. What changes is where you spend the effort after the site
+          is in shape.
+        </p>
+
+        <h2>What does a plan to get found look like?</h2>
+        <p>
+          Get the foundation right first, then check each place on its own.
+        </p>
+        <ul>
+          <li>
+            Search your service and your town on Google. Note whether you are
+            in the links or the map results.
+          </li>
+          <li>
+            On that same page, see whether there is a featured snippet or an
+            AI Overview, and whose words it uses.
+          </li>
+          <li>
+            Ask ChatGPT, Perplexity, Gemini and Grok to recommend a business
+            like yours nearby. Write down who they name and which sources
+            they cite.
+          </li>
+          <li>
+            Look at those cited sources. If your competitors show up on review
+            sites, directories or local articles where you don&apos;t, that is
+            the gap to close.
+          </li>
+        </ul>
+        <p>
+          If the checks disagree, fix the place where you are missing, and
+          don&apos;t assume the other results will follow on their own.
+        </p>
+        <p>
+          Then treat it like the rent. Put one person&apos;s name and a
+          monthly amount next to it, and run the same checks on the first of
+          every month. If you&apos;re still missing after three months, change
+          what you&apos;re working on.
+        </p>
+
+        <FAQ items={seoAeoGeoFaqEN} />
+        <CTA />
+      </>
+    ),
+  },
   {
     slug: "claude-o-grok-bot-para-tu-negocio",
     faq: ownerGuideFaqES,
