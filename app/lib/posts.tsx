@@ -3,6 +3,8 @@ import React from "react";
 export type Post = {
   slug: string;
   title: string;
+  // Shorter <title> for search results when the headline would be cut off.
+  seoTitle?: string;
   excerpt: string;
   date: string;
   dateISO: string;
@@ -60,7 +62,7 @@ const CTAes = () => (
 
 const FAQ = ({
   items,
-  title = "Frequently Asked Questions",
+  title = "Frequently asked questions",
 }: {
   items: { q: string; a: string }[];
   title?: string;
@@ -702,11 +704,39 @@ const seoAeoGeoFaqEN = [
   },
 ];
 
+const seoAeoGeoFaqES = [
+  {
+    q: "¿SEO, AEO y GEO son lo mismo?",
+    a: "Comparten la base: un sitio que las máquinas puedan leer y páginas que respondan lo que preguntan los clientes. Lo que cambia es el objetivo. Con el SEO buscas aparecer arriba en la lista de resultados de Google. Con el AEO buscas ser la respuesta directa en un fragmento destacado, en un asistente de voz o en un AI Overview. Con el GEO buscas que ChatGPT, Perplexity, Gemini y Grok te nombren y te citen cuando recomiendan un negocio.",
+  },
+  {
+    q: "¿Qué significa AEO?",
+    a: "AEO viene del inglés answer engine optimization, optimización para motores de respuesta. Es el trabajo de lograr que tu página sea la respuesta que el buscador muestra directamente, ya sea en un fragmento destacado, en un asistente de voz o en un AI Overview de Google.",
+  },
+  {
+    q: "¿Todavía necesito SEO si mis clientes le preguntan a la IA?",
+    a: "Sí. Mucha gente todavía busca en Google y hace clic en un resultado, y las respuestas de IA suelen apoyarse en páginas que los buscadores ya tienen indexadas. El SEO es la base, pero no cubre todos los lugares donde hoy te puede buscar un cliente.",
+  },
+  {
+    q: "¿Con agregar preguntas frecuentes y schema la IA va a citar mi negocio?",
+    a: "Ayudan a que las máquinas lean y citen bien tus páginas, y vale la pena tenerlos. Aun así, son el mínimo. Cuando un asistente recomienda un negocio, se apoya mucho en lo que otros dicen de él: reseñas, directorios, la cámara de comercio y la prensa local.",
+  },
+  {
+    q: "¿Cómo logra un negocio pequeño que otros sitios lo mencionen?",
+    a: "Pídeles reseñas a tus clientes contentos, y pídeles que cuenten qué trabajo hiciste y en qué pueblo. Regístrate en la cámara de comercio y en los directorios que usa la gente de tu zona. Patrocina un evento local o cuéntale una buena historia al periódico. Usa siempre el mismo nombre, la misma dirección y el mismo teléfono, para que todas esas menciones apunten al mismo negocio.",
+  },
+  {
+    q: "¿Cómo sé si los asistentes de IA recomiendan mi negocio?",
+    a: "Pregúntales a ChatGPT, Perplexity, Gemini y Grok lo mismo que preguntaría un cliente, por ejemplo, quién ofrece tu servicio en tu pueblo. Hazlo en español y en inglés. Anota a quién nombran y qué fuentes citan. Después busca lo mismo en Google y fíjate si apareces en los enlaces, en el mapa o en un AI Overview.",
+  },
+];
+
 export const posts: Post[] = [
   {
     slug: "seo-vs-aeo-vs-geo",
     faq: seoAeoGeoFaqEN,
     title: "You did everything right except the digital setup: SEO, AEO and GEO explained",
+    seoTitle: "SEO, AEO and GEO explained for small businesses",
     excerpt:
       "Driveway repair, washers and dryers, a cafe: you spent the money and do great work. Here's how SEO, AEO and GEO get you found.",
     date: "December 14, 2026",
@@ -927,6 +957,245 @@ export const posts: Post[] = [
 
         <FAQ items={seoAeoGeoFaqEN} />
         <CTA />
+      </>
+    ),
+  },
+  {
+    slug: "seo-vs-aeo-vs-geo-espanol",
+    faq: seoAeoGeoFaqES,
+    title: "Hiciste todo bien, menos tu presencia digital: SEO, AEO y GEO explicados",
+    seoTitle: "SEO, AEO y GEO explicados para negocios pequeños",
+    excerpt:
+      "Reparas asfalto, vendes lavadoras o tienes una cafetería. Invertiste y trabajas bien. Así te ayudan el SEO, el AEO y el GEO a que te encuentren.",
+    date: "14 de diciembre de 2026",
+    dateISO: "2026-12-14",
+    category: "Estrategia Digital",
+    readTime: "7 min de lectura",
+    coverImage: "/mountain-town-fall-peaks.jpg",
+    coverAlt:
+      "Picos con nieve ligera detrás de casas y árboles amarillos de otoño en un pueblo de montaña, el tipo de mercado local donde un negocio pequeño necesita que lo encuentren",
+    keywords:
+      "SEO vs AEO vs GEO en español, qué es AEO, qué es GEO, optimización para motores de respuesta, optimización para motores generativos, aparecer en ChatGPT, SEO para pequeños negocios, negocios latinos Colorado",
+    content: (
+      <>
+        <p>
+          Casi siempre, el tiempo, el esfuerzo y el dinero que le metes a tu
+          negocio son considerables. Si reparas entradas de asfalto, compraste
+          la camioneta, el remolque, el rodillo y la caja térmica antes de tapar
+          la primera grieta. Si vendes y reparas lavadoras y secadoras, pagas un
+          local, una van y un piso de ventas lleno de máquinas. Si tienes una
+          cafetería, pagas la renta, la máquina de espresso, las mesas y un
+          sistema de punto de venta que te cobra cada mes, haya clientes o no.
+          Eso sin contar las madrugadas ni los domingos que pasas haciendo
+          cuentas.
+        </p>
+        <p>
+          Además, tienes que cumplir lo que prometes todos los días, y lo
+          cumples. El asfalto aguanta el invierno. La secadora vuelve a
+          funcionar esa misma tarde. La cafetería abre a su hora y el café del
+          martes sale tan bueno como el del sábado. Tus clientes se lo dirían a
+          cualquiera.
+        </p>
+        <p>
+          Por eso duele hacer todo eso y que nadie más en tu zona sepa que
+          existes, o que no salgas entre los primeros cuando alguien busca
+          justo lo que haces. Es una oportunidad enorme que se te está yendo.
+        </p>
+        <p>
+          Hiciste todo bien, menos tu presencia digital. Creemos que casi
+          siempre pasa porque nunca hubo un plan para esa parte. Para el equipo
+          y para la fecha de apertura sí lo tenías. Si alguien te preguntara
+          cómo te encontraría esta semana una persona que no te conoce, ¿sabrías
+          qué contestarle? Es fácil que se te pase. El dueño del local te manda
+          su factura y el proveedor de equipo también, pero nadie te cobra por
+          la persona que se quedó sin secadora, buscó en el teléfono, no vio tu
+          nombre y llamó a otro negocio.
+        </p>
+
+        <h2>¿Por qué le importan el SEO, el AEO y el GEO a un negocio pequeño?</h2>
+        <p>
+          Las recomendaciones de boca en boca solo llegan a quienes conocen a
+          alguien que ya te conoce. La familia que se mudó el mes pasado saca el
+          teléfono. Puede revisar los resultados de Google, quedarse con la
+          única respuesta que sale arriba o preguntarle a un asistente de IA
+          como ChatGPT a quién llamar. (A la IA ahora también le dicen
+          superinteligencia.{" "}
+          <a href="/blog/trump-dice-si-musk-dice-superinteligencia">
+            Aquí te explicamos por qué
+          </a>
+          .)
+        </p>
+        <p>
+          El SEO, el AEO y el GEO son el trabajo de aparecer en esos lugares, en
+          ese mismo orden. Vas a escuchar que los tres son lo mismo. Es cierto
+          que comparten la base, pero cada uno persigue algo distinto, y de eso
+          depende en qué te conviene invertir tu tiempo y tu dinero.
+        </p>
+
+        <h2>¿Qué tienen en común el SEO, el AEO y el GEO?</h2>
+        <p>
+          Para los tres necesitas un sitio que puedan leer los buscadores y las
+          herramientas de IA. También necesitas páginas que respondan lo que
+          preguntan tus clientes, con las palabras que ellos usan, y que tu
+          nombre, dirección, teléfono y servicios sean los mismos en todos
+          lados.
+        </p>
+        <p>
+          Sin esa base, ninguno de los tres funciona bien. Si el menú de tu
+          cafetería es solo una foto, o si tu taller de electrodomésticos tiene
+          un teléfono en Google y otro en Yelp, empieza por corregir eso. A
+          partir de ahí, cada uno tiene su propio objetivo.
+        </p>
+
+        <h2>¿Qué se busca con el SEO?</h2>
+        <p>
+          Con el SEO, la optimización para motores de búsqueda, buscas aparecer
+          entre los primeros resultados de Google: la lista de enlaces y, en las
+          búsquedas locales, el mapa que sale arriba de ella.
+        </p>
+        <p>
+          Imagina a alguien en Eagle que encuentra su entrada llena de grietas
+          después del invierno y escribe &ldquo;reparación de asfalto en
+          Eagle&rdquo;. Aquí lo que cuenta es la posición. Si tu empresa sale
+          entre las primeras, el SEO cumplió. Para llegar ahí todavía pesan
+          mucho los enlaces de otros sitios hacia el tuyo, las páginas que
+          coinciden con lo que la gente escribe y un sitio que Google pueda
+          recorrer e indexar. Una página sobre reparación de entradas, con los
+          pueblos que atiendes y fotos de trabajos terminados, le dice mucho más
+          a Google que una página de inicio donde solo se lee
+          &ldquo;pavimentación&rdquo;.
+        </p>
+
+        <h2>¿Qué se busca con el AEO?</h2>
+        <p>
+          Si alguna vez le preguntaste algo a Siri o al Asistente de Google y te
+          leyó una sola respuesta, ya conoces el AEO. Sus siglas en inglés
+          significan optimización para motores de respuesta, y la meta es que
+          esa respuesta sea la tuya. Puede ser el fragmento destacado que Google
+          pone hasta arriba, lo que te lee un asistente de voz o el texto de un
+          AI Overview.
+        </p>
+        <p>
+          Piensa en alguien que tiene la ropa mojada enfrente y pregunta
+          &ldquo;¿por qué mi secadora prende pero no calienta?&rdquo;. Va a leer
+          o a escuchar una respuesta, y esa respuesta puede salir de tu página o
+          de la de otro. Quizá nunca entre a tu sitio. Pero si tu taller pone
+          esa pregunta como título y la contesta con claridad en una o dos
+          oraciones, es más fácil que te citen, y tu nombre puede estar ahí
+          cuando esa persona se dé cuenta de que necesita un técnico. En agosto
+          explicamos por qué en un AI Overview{" "}
+          <a href="/blog/no-te-posicionas-te-seleccionan">
+            no te posicionas, te seleccionan
+          </a>
+          .
+        </p>
+
+        <h2>¿Qué se busca con el GEO?</h2>
+        <p>
+          Con el GEO, la optimización para motores generativos, buscas que
+          ChatGPT, Perplexity, Gemini o Grok te nombren y te citen cuando
+          escriben una respuesta. Alguien pregunta &ldquo;¿dónde puedo tomar un
+          buen café y trabajar una hora en Eagle?&rdquo;, y el asistente
+          menciona unas cuantas cafeterías y muchas veces enlaza las fuentes que
+          usó.
+        </p>
+        <p>
+          Tu sitio importa, pero el asistente también lee lo que otros dicen de
+          ti. Cuando revisamos qué fuentes citan las respuestas de IA, muchas
+          veces no es el sitio del propio negocio. Son reseñas, directorios
+          locales, listados de la cámara de comercio y, de vez en cuando, una
+          nota del periódico local. Por eso, en nuestro trabajo, las menciones
+          están en primer lugar entre las señales de GEO que revisamos.
+        </p>
+        <p>
+          Las preguntas frecuentes y el schema siguen teniendo su lugar en tu
+          sitio, porque ayudan a que una máquina entienda tus páginas y las cite
+          bien. Tómalos como la base que cualquier sitio bien hecho debe tener.
+          Lo que más influye para que un asistente te recomiende a ti, y no al
+          negocio de la otra cuadra, es que otras personas hablen de ti. En abril
+          tratamos el tema del GEO más a fondo en{" "}
+          <a href="/blog/geo-vs-seo-espanol">GEO vs. SEO</a>.
+        </p>
+
+        <img
+          src="/colorado-peak-dirt-road.jpg"
+          alt="Pico nevado de Colorado detrás de un camino de tierra, en el tipo de pueblo de montaña donde los negocios pequeños compiten en Google y en las respuestas de IA"
+        />
+
+        <h2>¿Puedes aparecer en un lugar y no en otro?</h2>
+        <p>
+          Sí. Imagina una cafetería en Eagle que sale muy bien en Google cuando
+          buscan su nombre o &ldquo;café en Eagle&rdquo;. Si le haces a un
+          asistente la misma pregunta sobre dónde trabajar una hora, puede
+          nombrar dos cafeterías de un pueblo vecino, porque esas dos tienen
+          reseñas y un artículo en un blog local que hablan de laptops y
+          enchufes. El SEO de la primera cafetería está bien. El asistente
+          simplemente encontró más información sobre las otras.
+        </p>
+        <p>
+          También les pasa a los mejores en lo suyo. Imagina a una agente de
+          bienes raíces de lujo que está entre las que más venden en un pueblo
+          de esquí. Conoce el mercado calle por calle, devuelve las llamadas el
+          mismo día y, un año después del cierre, todavía llama a sus clientes
+          para saber cómo están. Todos sus colegas la conocen. Pero un comprador
+          en Monterrey le pregunta a ChatGPT a quién llamar para comprar una
+          casa cerca de las pistas, y la respuesta nombra a otros tres agentes,
+          porque sus reseñas, sus ventas y sus notas de prensa están publicadas
+          donde el asistente las puede leer. Por muy bueno que sea su
+          seguimiento, no le sirve con un comprador que nunca supo su nombre.
+        </p>
+        <p>
+          Al revés también pasa. Una empresa de pavimentación puede salir en las
+          respuestas de IA porque el periódico local escribió sobre ella y, aun
+          así, quedarse en la segunda página de Google porque su sitio es lento
+          o tiene muy poco contenido.
+        </p>
+        <p>
+          Eso no significa que necesites tres sitios web, ni que debas pagarles
+          a tres proveedores por tres proyectos separados. Un solo sitio, claro
+          y bien hecho, sirve para los tres. Lo que cambia es a qué le dedicas
+          el esfuerzo una vez que el sitio está en orden.
+        </p>
+
+        <h2>¿Cómo se ve un plan para que te encuentren?</h2>
+        <p>Primero arregla la base. Después revisa cada lugar por separado.</p>
+        <ul>
+          <li>
+            Busca en Google tu servicio y el nombre de tu pueblo. Fíjate si
+            sales en los enlaces o en el mapa.
+          </li>
+          <li>
+            En esa misma página, revisa si hay un fragmento destacado o un AI
+            Overview, y de quién es el texto que usa.
+          </li>
+          <li>
+            Pídeles a ChatGPT, Perplexity, Gemini y Grok que te recomienden un
+            negocio como el tuyo en tu zona. Anota a quién nombran y qué fuentes
+            citan.
+          </li>
+          <li>
+            Revisa esas fuentes. Si tus competidores salen en sitios de reseñas,
+            directorios o artículos locales donde tú no estás, ahí es donde
+            tienes que trabajar.
+          </li>
+          <li>
+            Haz las mismas búsquedas en español y en inglés. Los resultados
+            pueden ser distintos, y tus clientes pueden buscar en cualquiera de
+            los dos idiomas.
+          </li>
+        </ul>
+        <p>
+          Si sales bien en un lugar y mal en otro, trabaja en el que te falta. No
+          des por hecho que los demás se van a arreglar solos.
+        </p>
+        <p>
+          Después trátalo como la renta. Ponle un responsable y un monto mensual,
+          y repite las mismas búsquedas el primer día de cada mes. Si a los tres
+          meses sigues sin aparecer, cambia lo que estás haciendo.
+        </p>
+
+        <FAQ items={seoAeoGeoFaqES} title="Preguntas frecuentes" />
+        <CTAes />
       </>
     ),
   },

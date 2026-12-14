@@ -25,7 +25,7 @@ export async function generateMetadata({
   const lang = getLang(slug);
   const translation = getTranslation(slug);
   return {
-    title: post.title,
+    title: post.seoTitle ?? post.title,
     description: post.excerpt,
     keywords: post.keywords,
     alternates: {
