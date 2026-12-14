@@ -713,9 +713,9 @@ export const posts: Post[] = [
     dateISO: "2026-12-14",
     category: "Digital Strategy",
     readTime: "6 min read",
-    coverImage: "/gore-creek-bridge-vail.jpg",
+    coverImage: "/mountain-town-fall-peaks.jpg",
     coverAlt:
-      "A pedestrian bridge over Gore Creek in Vail, Colorado, in the Eagle River Valley where Doble AI works with small local businesses on SEO, AEO and GEO",
+      "Snow-dusted mountain peaks above homes and yellow fall trees in a mountain town, the kind of local market where small businesses need to be found",
     keywords:
       "SEO vs AEO vs GEO, AEO answer engine optimization, generative engine optimization, GEO vs SEO, AI Overviews, get cited by ChatGPT, small business AI search visibility, local business SEO Colorado mountain towns",
     content: (
