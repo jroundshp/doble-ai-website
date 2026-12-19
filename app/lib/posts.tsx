@@ -730,6 +730,10 @@ const seoAeoGeoFaqES = [
     a: "Pídeles reseñas a tus clientes contentos, y pídeles que cuenten qué trabajo hiciste y en qué pueblo. Regístrate en la cámara de comercio y en los directorios que usa la gente de tu zona. Patrocina un evento local o cuéntale una buena historia al periódico. Usa siempre el mismo nombre, la misma dirección y el mismo teléfono, para que todas esas menciones apunten al mismo negocio.",
   },
   {
+    q: "¿Qué hago si la IA da mal mi horario o mis servicios?",
+    a: "Fíjate qué fuente citó el asistente. Casi siempre los datos viejos vienen de un directorio antiguo, de un perfil que nunca reclamaste o de una página vieja de tu propio sitio. Corrige primero tu sitio web y tu Perfil de Empresa en Google, y después los directorios que todavía tengan la información anterior.",
+  },
+  {
     q: "¿Cómo sé si los asistentes de IA recomiendan mi negocio?",
     a: "Pregúntales a ChatGPT, Perplexity, Gemini y Grok lo mismo que preguntaría un cliente, por ejemplo, quién ofrece tu servicio en tu pueblo. Hazlo en español y en inglés. Anota a quién nombran y qué fuentes citan. Después busca lo mismo en Google y fíjate si apareces en los enlaces, en el mapa o en un AI Overview.",
   },
@@ -1023,7 +1027,7 @@ export const posts: Post[] = [
     date: "14 de diciembre de 2026",
     dateISO: "2026-12-14",
     category: "Estrategia Digital",
-    readTime: "7 min de lectura",
+    readTime: "8 min de lectura",
     coverImage: "/mountain-town-fall-peaks.jpg",
     coverAlt:
       "Picos con nieve ligera detrás de casas y árboles amarillos de otoño en un pueblo de montaña, el tipo de mercado local donde un negocio pequeño necesita que lo encuentren",
@@ -1223,6 +1227,33 @@ export const posts: Post[] = [
           el esfuerzo una vez que el sitio está en orden.
         </p>
 
+        <h2>¿Qué pasa después de que la IA nombra tu negocio?</h2>
+        <p>
+          Aparecer en la respuesta es apenas la mitad. Vas a ver que algunos
+          ya dividen la búsqueda en seis siglas, con AXO, AIO y SXO además de
+          las tres de este artículo. No hace falta aprenderse más etiquetas. Una
+          vez que tu negocio empieza a aparecer, importan dos cosas concretas.
+        </p>
+        <p>
+          La primera es que la IA diga bien quién eres. Pregúntales a ChatGPT,
+          Gemini, Perplexity y Grok qué hace tu negocio y a qué hora abres. A
+          veces un negocio sale en una respuesta con un horario equivocado o con
+          un servicio que dejó de dar hace años, sacado de un directorio viejo.
+          Si un cliente ve que cierras a las 5 cuando cierras a las 7, o cree
+          que no reparas su marca de secadora, llama al siguiente de la lista y
+          tú nunca te enteras.
+        </p>
+        <p>
+          La segunda es que el cliente, o la herramienta de IA que lo está
+          ayudando, pueda dar el siguiente paso. Cada vez más gente le pide a la
+          IA que compare negocios de la zona, que lea el menú y que busque dónde
+          reservar o pedir una cotización. Si el menú de tu cafetería sigue
+          siendo una foto, o tu formulario de cotización no funciona en el
+          celular, pierdes el trabajo aunque te hayan recomendado. Pon en tu
+          sitio, en texto, tus servicios, tu horario, la zona que cubres y una
+          forma de reservar o cotizar que funcione.
+        </p>
+
         <h2>¿Cómo se ve un plan para que te encuentren?</h2>
         <p>Primero arregla la base. Después revisa cada lugar por separado.</p>
         <ul>
@@ -1248,6 +1279,17 @@ export const posts: Post[] = [
             Haz las mismas búsquedas en español y en inglés. Los resultados
             pueden ser distintos, y tus clientes pueden buscar en cualquiera de
             los dos idiomas.
+          </li>
+          <li>
+            Lee lo que esos asistentes dicen de tu horario, tus servicios y tus
+            precios. Si algo está mal o viejo, fíjate qué directorio o página
+            citaron y corrígelo ahí.
+          </li>
+          <li>
+            Mide si esas menciones se convierten en clientes. Revisa en las
+            estadísticas de tu sitio cuántas visitas llegan desde ChatGPT,
+            Perplexity o Claude, y pregúntale a cada cliente nuevo cómo te
+            encontró.
           </li>
         </ul>
         <p>
