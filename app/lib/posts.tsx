@@ -699,6 +699,10 @@ const seoAeoGeoFaqEN = [
     a: "Ask happy customers for reviews, and ask them to say what you did and where. Get listed with your local chamber and the directories people in your town use. Sponsor a local event, join a trail or town association, or give the local paper a story. Keep your name, address and phone identical everywhere so all of those mentions point to the same business.",
   },
   {
+    q: "What if AI mentions my business with the wrong hours or services?",
+    a: "Check which source the assistant cited. AI tools usually pull outdated details from an old directory listing, an unclaimed profile or an old page on your own site. Fix your website and Google Business Profile first, then update the listings that still carry the old details.",
+  },
+  {
     q: "How do I check whether AI assistants recommend my business?",
     a: "Ask ChatGPT, Perplexity, Gemini and Grok the questions a customer would ask, like who does your service in your town. Write down who gets named and which sources the answer cites. Then search the same thing on Google and note whether you show up in the links, the map results or an AI Overview.",
   },
@@ -742,7 +746,7 @@ export const posts: Post[] = [
     date: "December 14, 2026",
     dateISO: "2026-12-14",
     category: "Digital Strategy",
-    readTime: "6 min read",
+    readTime: "7 min read",
     coverImage: "/mountain-town-fall-peaks.jpg",
     coverAlt:
       "Snow-dusted mountain peaks above homes and yellow fall trees in a mountain town, the kind of local market where small businesses need to be found",
@@ -933,6 +937,32 @@ export const posts: Post[] = [
           is in shape.
         </p>
 
+        <h2>What happens after AI names your business?</h2>
+        <p>
+          Showing up in an answer is only half of it. You&apos;ll see
+          marketers splitting search into six acronyms now, adding AXO, AIO
+          and SXO to the pile. Skip the extra labels. Once your business starts
+          showing up, two practical checks matter.
+        </p>
+        <p>
+          First, check whether AI describes you accurately. Ask ChatGPT,
+          Gemini, Perplexity and Grok what your business does and when
+          you&apos;re open. A business can show up in an AI answer with wrong
+          hours or a service it dropped years ago, pulled from a stale
+          directory. A homeowner who sees the wrong hours or thinks you
+          don&apos;t service their brand moves on to the next name before they
+          ever call.
+        </p>
+        <p>
+          Second, make it easy for both a customer and an AI tool to take the
+          next step. More buyers are letting AI compare local options, read
+          menus and look for a way to book or request a quote. If your cafe
+          menu is still a photo or your quote form breaks on a phone, you lose
+          the job even after you win the recommendation. Put your services,
+          hours, service area and a working booking or quote path in plain
+          text on your site.
+        </p>
+
         <h2>What does a plan to get found look like?</h2>
         <p>
           Get the foundation right first, then check each place on its own.
@@ -955,6 +985,16 @@ export const posts: Post[] = [
             Look at those cited sources. If your competitors show up on review
             sites, directories or local articles where you don&apos;t, that is
             the gap to close.
+          </li>
+          <li>
+            Read what those assistants say about your hours, services and
+            pricing. If anything is wrong or outdated, check which directory or
+            old page they cited and fix it there.
+          </li>
+          <li>
+            Track whether those mentions turn into work. Check your site
+            analytics for visits coming from ChatGPT, Perplexity or Claude, and
+            make it a habit to ask new callers how they found you.
           </li>
         </ul>
         <p>
