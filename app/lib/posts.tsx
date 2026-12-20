@@ -20,12 +20,16 @@ export type Post = {
   content: React.ReactNode;
 };
 
-const CTA = () => (
+const CTA = ({
+  heading = "Get a free business audit.",
+}: {
+  heading?: string;
+} = {}) => (
   <div className="mt-12 p-8 bg-orange-500/10 border border-orange-500/30 rounded-2xl text-center">
     <p className="text-sm text-orange-500 font-semibold tracking-widest uppercase mb-3">
       Ready to find out where you stand?
     </p>
-    <h3 className="text-2xl font-bold mb-3">Get a free business audit.</h3>
+    <h3 className="text-2xl font-bold mb-3">{heading}</h3>
     <p className="text-[#a3a3a3] mb-6 max-w-md mx-auto">
       We&apos;ll review your digital presence, competitive position, and where
       AI can make the biggest difference, at no charge.
@@ -766,6 +770,33 @@ const namedByAiFaqEN = [
   },
 ];
 
+const namedByAiFaqES = [
+  {
+    q: "¿Un archivo llms.txt ayuda a que mi negocio aparezca en ChatGPT?",
+    a: "Por sí solo, poco. Un llms.txt es un archivo de texto corto que les indica a los rastreadores de IA cuáles son tus páginas más útiles. Google ya dijo que no lo usa, y ninguna empresa de IA ha dicho que lo tome en cuenta para recomendar negocios. Se hace en veinte minutos y no hace daño, pero no compensa un sitio que la IA no puede leer ni un negocio del que nadie habla.",
+  },
+  {
+    q: "¿Necesito schema para aparecer en las respuestas de la IA?",
+    a: "El schema ayuda a que las máquinas lean tu página, así que es parte de la base. Solo funciona si coincide con lo que la página dice de verdad. Si el schema anuncia horarios o servicios que la página no muestra, se ignora o, peor, se lee como una contradicción. Tómalo como parte de un sitio legible, no como un interruptor que activa las recomendaciones de la IA.",
+  },
+  {
+    q: "¿El SEO murió ahora que la gente busca con IA?",
+    a: "No. Las respuestas de la IA se apoyan en las mismas páginas que los buscadores ya indexan, y mucha gente sigue haciendo clic en un resultado de Google. Un buen SEO es casi toda la base. Lo que cambió es que posicionarse ya no es la meta final: las reseñas y las menciones en otros sitios deciden si la IA te nombra.",
+  },
+  {
+    q: "¿Cuántas reseñas necesita un negocio para que la IA lo recomiende?",
+    a: "No hay un número publicado. Lo que vemos es que un flujo constante de reseñas recientes, con respuestas del dueño, pesa más que un total grande que dejó de crecer hace años. Unas cuantas reseñas nuevas al mes es una meta realista para la mayoría de los negocios locales.",
+  },
+  {
+    q: "¿Cuánto tarda un negocio en empezar a aparecer en las respuestas de la IA?",
+    a: "Los arreglos de la base, como corregir horarios o completar el Perfil de Empresa en Google, pueden notarse en pocas semanas, cuando la IA vuelve a rastrear. Las reseñas y las menciones se acumulan en meses. Haz las mismas preguntas cada mes para ver el cambio en lugar de adivinarlo.",
+  },
+  {
+    q: "¿Puedo pagar para que ChatGPT o la IA de Google me recomienden?",
+    a: "Algunas herramientas de IA ya venden anuncios, y esos aparecen marcados como anuncios. La recomendación dentro de la respuesta, la que no lleva esa etiqueta, no se puede comprar. Quien te venda un lugar garantizado en las respuestas de la IA te está vendiendo uno de los atajos, no la recomendación.",
+  },
+];
+
 export const posts: Post[] = [
   {
     slug: "how-a-local-business-gets-named-by-ai",
@@ -807,12 +838,7 @@ export const posts: Post[] = [
           When someone asks ChatGPT, Gemini or Google&apos;s AI Overview for
           the best plumber or breakfast spot in town, the tool builds its
           answer from two things: what it can read about you, and what other
-          people say about you. AI (you may also see it called SI, short for
-          Super Intelligence, since{" "}
-          <a href="/blog/trump-says-si-musk-says-superintelligence">
-            the U.S. government renamed it in September
-          </a>
-          ) doesn&apos;t take your word for it. It looks for agreement across
+          people say about you. AI doesn&apos;t take your word for it. It looks for agreement across
           your site, your Google profile, your reviews and the rest of the
           web.
         </p>
@@ -897,8 +923,27 @@ export const posts: Post[] = [
           breakfast in Avon.&rdquo; Put them to ChatGPT, Gemini, Perplexity
           and Google&apos;s AI Mode. Note who gets named, and whether the
           details about you are right. Do it again next month with the same
-          questions. When an answer gets your hours or services wrong, trace it
-          back to the floor and fix the source.
+          questions. Also check your site analytics for visits from ChatGPT,
+          Perplexity and other AI tools, and ask new callers how they found
+          you. When an answer gets your hours or services wrong, trace it back
+          to the floor and fix the source.
+        </p>
+
+        <h2>What happens after AI names your business?</h2>
+        <p>
+          Getting named is only half of it. A customer or an AI tool still has
+          to see the right details and find a way to take the next step.
+        </p>
+        <p>
+          Check what the AI tools say about your hours, services and prices.
+          If anything is wrong, find the old directory listing or page they
+          took it from and fix it there.
+        </p>
+        <p>
+          Then put your services, hours, service area and prices or price
+          ranges in plain text on your site, with a booking or quote form that
+          works on a phone. If a menu is only a photo or the quote form breaks,
+          you can lose the job even after AI recommends you.
         </p>
 
         <h2>Where should a small business start?</h2>
@@ -912,7 +957,190 @@ export const posts: Post[] = [
         </p>
 
         <FAQ items={namedByAiFaqEN} />
-        <CTA />
+        <CTA heading="Get a free snapshot of where you stand." />
+      </>
+    ),
+  },
+  {
+    slug: "como-lograr-que-la-ia-recomiende-tu-negocio",
+    faq: namedByAiFaqES,
+    title: "Cómo lograr que la IA recomiende tu negocio (y los atajos que no lo consiguen)",
+    seoTitle: "Cómo lograr que la IA recomiende tu negocio local",
+    excerpt:
+      "Un llms.txt, un plugin, un paquete de backlinks: ninguno basta para que ChatGPT te nombre. Estas son las cuatro capas que sí, construidas desde la base.",
+    date: "20 de diciembre de 2026",
+    dateISO: "2026-12-20",
+    category: "Estrategia Digital",
+    readTime: "6 min de lectura",
+    coverImage: "/work/ai-search-floor-cover-es.jpg",
+    coverAlt:
+      "Gráfico de Doble AI titulado Cómo lograr que la IA recomiende tu negocio, con cuatro atajos tachados junto a cuatro capas: la base, la prueba, las menciones y el seguimiento",
+    keywords:
+      "cómo aparecer en ChatGPT, que la IA recomiende mi negocio, búsqueda con IA negocio local, visibilidad en IA para pequeños negocios, sirve el llms.txt, reseñas y recomendaciones de IA, Perfil de Empresa en Google IA, negocios latinos Colorado",
+    content: (
+      <>
+        <p>
+          Si tienes un negocio pequeño, seguro ya te llegó la oferta: agrega
+          este archivo y ChatGPT te va a encontrar, instala este plugin, compra
+          este paquete de enlaces. Algunas cuestan unos cientos de dólares y
+          cada una apunta a algo real, pero ninguna, por sí sola, logra que la
+          IA nombre tu negocio.
+        </p>
+        <p>
+          Con nuestros clientes usamos otra imagen: una pila de cuatro capas
+          que se construye desde abajo.
+        </p>
+
+        <img
+          src="/work/ai-search-floor-es.jpg"
+          alt="Gráfico: a la izquierda, cuatro atajos tachados (un archivo llms.txt, un plugin, un paquete de backlinks, el SEO murió). A la derecha, cuatro capas apiladas: 1 la base, 2 la prueba, 3 las menciones, 4 el seguimiento, con la base resaltada abajo"
+        />
+
+        <h2>¿Qué decide si la IA nombra tu negocio?</h2>
+        <p>
+          Cuando alguien le pregunta a ChatGPT, a Gemini o a la vista creada
+          con IA de Google por el mejor plomero o el mejor lugar para desayunar
+          de la zona, la herramienta arma la respuesta con dos cosas: lo que
+          puede leer sobre ti y lo que otros dicen de ti. La IA no te cree solo
+          porque tú lo digas. Busca que coincidan tu sitio, tu perfil de
+          Google, tus reseñas y el resto de la web.
+        </p>
+        <p>
+          Por eso las cuatro capas van apiladas. La base hace que la IA pueda
+          leerte; la prueba y las menciones hacen que te crea; el seguimiento
+          te dice si todo eso está funcionando.
+        </p>
+
+        <h2>¿Por qué los atajos no funcionan por sí solos?</h2>
+        <p>
+          Un llms.txt es un archivo de texto corto que les señala a los
+          rastreadores de IA tus mejores páginas. Google ya dijo que no lo usa.
+          No hace daño y se hace rápido, pero es un letrero, y un letrero que
+          apunta a páginas sin respuestas no sirve de mucho.
+        </p>
+        <p>
+          Un plugin puede agregar schema a tu sitio. Lo que no puede es
+          escribir las respuestas que les faltan a tus páginas, ni conseguirte
+          una sola reseña.
+        </p>
+        <p>
+          Un paquete de backlinks te compra enlaces en sitios que nadie de tu
+          zona lee. Lo que mueve las respuestas de la IA es que te mencionen
+          donde tus clientes sí leen, con enlace o sin él.
+        </p>
+        <p>
+          Lo de &ldquo;el SEO murió&rdquo; es al revés: las respuestas de la
+          IA se nutren de las mismas páginas que indexan los buscadores, y un
+          buen SEO es casi toda la base. Si los términos te suenan nuevos, los
+          explicamos en{" "}
+          <a href="/blog/seo-vs-aeo-vs-geo-espanol">
+            nuestra guía de SEO, AEO y GEO
+          </a>
+          .
+        </p>
+
+        <h2>¿Qué es la base y por qué va primero?</h2>
+        <p>
+          La base responde una sola pregunta: ¿la IA puede leerte? Eso
+          significa:
+        </p>
+        <ul>
+          <li>
+            Que las respuestas que buscan tus clientes estén escritas en la
+            página, no escondidas en un menú en PDF o en una imagen.
+          </li>
+          <li>Que el schema coincida con lo que dice la página.</li>
+          <li>Que tu Perfil de Empresa en Google tenga todos los campos completos.</li>
+          <li>
+            Que tengas ficha en Bing Places, porque varios asistentes de IA se
+            apoyan en el índice de Bing.
+          </li>
+          <li>
+            Que el nombre, la dirección y el teléfono de tu negocio sean los
+            mismos en todas partes.
+          </li>
+        </ul>
+        <p>
+          Aquí es donde fallan la mayoría de los sitios locales que revisamos.
+          Un negocio puede tener doscientas reseñas de cinco estrellas, pero si
+          su sitio dice un horario y Google dice otro, la IA tiene que
+          adivinar, y muchas veces termina nombrando a otro. Si buena parte de
+          tus clientes busca en español, tener páginas en español también es
+          parte de la base.
+        </p>
+
+        <h2>¿Cómo influyen las reseñas en lo que recomienda la IA?</h2>
+        <p>
+          Las reseñas son la prueba. Pesan más unas cuantas reseñas recientes
+          cada mes que un total grande que dejó de crecer en 2022. Las
+          respuestas del dueño también cuentan: muestran que el negocio está
+          activo y suman tus propias palabras a lo que se dice de ti. Ayudan
+          las fotos recientes y los sitios de reseñas que la IA consulta además
+          de Google, como Yelp, TripAdvisor y los directorios de tu sector.
+        </p>
+
+        <h2>¿Qué cuenta como mención y cómo se consigue?</h2>
+        <p>
+          Una mención es que tu negocio aparezca nombrado en un lugar que no
+          controlas: una nota en la prensa local, la ficha de la cámara de
+          comercio o de la oficina de turismo, un grupo de Facebook donde
+          alguien pide recomendaciones, un hilo de Reddit, una lista de los
+          mejores de la zona. Aunque no lleve enlace, cuenta igual.
+        </p>
+        <p>
+          Se consiguen a la antigua y con paciencia. Dale una declaración al
+          periódico local cuando escriba sobre tu rubro. Únete a la cámara de
+          comercio y asegúrate de que tu ficha esté completa. Patrocina lo que
+          tus clientes ya frecuentan. Cuando alguien en un grupo de la
+          comunidad haga una pregunta que sabes responder, contéstala como
+          dueño, sin discurso de venta.
+        </p>
+
+        <h2>¿Cómo sé si la IA está recomendando mi negocio?</h2>
+        <p>
+          Preguntándole. Anota diez preguntas que tus clientes hacen de verdad,
+          como &ldquo;¿quién arregla secadoras cerca de Eagle?&rdquo; o
+          &ldquo;¿dónde desayunar en Avon?&rdquo;, y házselas a ChatGPT, a
+          Gemini, a Perplexity y al Modo IA de Google. Fíjate a quién nombran y
+          si los datos sobre ti son correctos. Repite el ejercicio el mes
+          siguiente con las mismas preguntas. Revisa también en las
+          estadísticas de tu sitio si llegan visitas desde ChatGPT, Perplexity
+          u otras herramientas de IA, y pregúntales a los clientes nuevos cómo
+          te encontraron. Cuando una respuesta tenga mal tu horario o tus
+          servicios, rastrea el error hasta la base y corrígelo en el origen.
+        </p>
+
+        <h2>¿Qué pasa después de que la IA nombra tu negocio?</h2>
+        <p>
+          Que te nombren es solo la mitad. El cliente —o la propia
+          herramienta de IA— todavía tiene que ver los datos correctos y
+          encontrar cómo dar el siguiente paso.
+        </p>
+        <p>
+          Revisa qué dicen las herramientas de IA sobre tu horario, tus
+          servicios y tus precios. Si algo está mal, busca el directorio viejo
+          o la página de donde lo sacaron y corrígelo ahí.
+        </p>
+        <p>
+          Después, pon en tu sitio, en texto normal, tus servicios, tu horario,
+          la zona que atiendes y tus precios o rangos de precio, con un
+          formulario de reserva o de cotización que funcione bien en el
+          celular. Si tu menú es solo una foto o el formulario falla, puedes
+          perder el trabajo aunque la IA te haya recomendado.
+        </p>
+
+        <h2>¿Por dónde empieza un negocio pequeño?</h2>
+        <p>
+          Por la base, y esta misma semana. Abre tu Perfil de Empresa en Google
+          y revisa que el horario, los servicios y el teléfono coincidan
+          exactamente con los de tu sitio. Luego hazle a ChatGPT las tres
+          preguntas que más te hacen tus clientes y anota a quién nombra. Esa
+          lista es tu punto de partida, y los negocios que aparecen en ella son
+          tu verdadera competencia en las respuestas de la IA.
+        </p>
+
+        <FAQ items={namedByAiFaqES} title="Preguntas frecuentes" />
+        <CTAes />
       </>
     ),
   },
