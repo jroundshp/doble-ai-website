@@ -55,7 +55,7 @@ const CTAes = () => (
       puede marcar la mayor diferencia — sin costo alguno.
     </p>
     <a
-      href="/#contact"
+      href="/es#contact"
       className="inline-block bg-orange-500 hover:bg-orange-400 text-white font-semibold px-8 py-3 rounded-full transition-colors"
       style={{ color: "#fff", textDecoration: "none" }}
     >
@@ -925,8 +925,7 @@ export const posts: Post[] = [
           details about you are right. Do it again next month with the same
           questions. Also check your site analytics for visits from ChatGPT,
           Perplexity and other AI tools, and ask new callers how they found
-          you. When an answer gets your hours or services wrong, trace it back
-          to the floor and fix the source.
+          you.
         </p>
 
         <h2>What happens after AI names your business?</h2>
@@ -1106,8 +1105,7 @@ export const posts: Post[] = [
           siguiente con las mismas preguntas. Revisa también en las
           estadísticas de tu sitio si llegan visitas desde ChatGPT, Perplexity
           u otras herramientas de IA, y pregúntales a los clientes nuevos cómo
-          te encontraron. Cuando una respuesta tenga mal tu horario o tus
-          servicios, rastrea el error hasta la base y corrígelo en el origen.
+          te encontraron.
         </p>
 
         <h2>¿Qué pasa después de que la IA nombra tu negocio?</h2>
