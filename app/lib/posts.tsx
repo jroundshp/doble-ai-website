@@ -739,7 +739,183 @@ const seoAeoGeoFaqES = [
   },
 ];
 
+const namedByAiFaqEN = [
+  {
+    q: "Does an llms.txt file help my business show up in ChatGPT?",
+    a: "Not much on its own. An llms.txt file is a short text file that points AI crawlers to your most useful pages. Google has said it doesn't use it, and no AI company has said it ranks businesses by it. It takes twenty minutes and does no harm, but it can't make up for a site the tools can't read, or for a business nobody talks about.",
+  },
+  {
+    q: "Do I need schema markup to show up in AI answers?",
+    a: "Schema helps machines read your page, so it belongs in the floor. It only works when it matches what the page actually says. Schema that lists hours or services the page doesn't show gets ignored, or worse, gets read as a mismatch. Treat it as part of a readable site, not a switch that turns on AI recommendations.",
+  },
+  {
+    q: "Is SEO dead now that people use AI search?",
+    a: "No. AI answers lean on the same pages search engines already index, and plenty of customers still click a Google result. Good SEO is most of the floor. The difference is that ranking is no longer the finish line: reviews and mentions in other places decide whether the AI names you.",
+  },
+  {
+    q: "How many reviews does a business need to get recommended by AI?",
+    a: "There's no published number. What we see is that a steady flow of recent reviews, with replies from the owner, counts for more than a large total that stopped growing years ago. A few new reviews every month is a realistic goal for most local businesses.",
+  },
+  {
+    q: "How long does it take to start showing up in AI answers?",
+    a: "Fixes to the floor, like matching hours and filling in a Google Business Profile, can show up within weeks once the tools recrawl. Reviews and mentions build over months. Track the same questions every month so you can see the change instead of guessing at it.",
+  },
+  {
+    q: "Can I pay to be recommended by ChatGPT or Google's AI?",
+    a: "Some AI tools now sell ads, and those are labeled as ads. The unlabeled recommendation in the answer can't be bought. Anyone selling a guaranteed spot in AI answers is selling one of the shortcuts, not the recommendation itself.",
+  },
+];
+
 export const posts: Post[] = [
+  {
+    slug: "how-a-local-business-gets-named-by-ai",
+    faq: namedByAiFaqEN,
+    title: "How a local business gets named by AI (and the shortcuts that won't do it)",
+    seoTitle: "How a local business gets named by AI",
+    excerpt:
+      "An llms.txt file, a plugin, a backlink package: none of them gets you named by ChatGPT alone. Here are the four layers that do, built from the floor up.",
+    date: "December 20, 2026",
+    dateISO: "2026-12-20",
+    category: "Digital Strategy",
+    readTime: "6 min read",
+    coverImage: "/work/ai-search-floor-cover-en.jpg",
+    coverAlt:
+      "Doble AI graphic titled How a local business gets named by AI, with four sold shortcuts crossed out beside a four-layer stack: the floor, proof, mentions and tracking",
+    keywords:
+      "how to get recommended by ChatGPT, get my business in AI answers, local business AI search, AI search visibility small business, does llms.txt help, reviews AI recommendations, Google Business Profile AI, show up in ChatGPT local",
+    content: (
+      <>
+        <p>
+          If you own a small business, you&apos;ve probably seen the pitch by
+          now. Add this file and ChatGPT will find you. Install this plugin.
+          Buy this package of links. Some of these cost a few hundred dollars,
+          and each one points at something real. None of them gets a business
+          named on its own.
+        </p>
+        <p>
+          Here&apos;s the picture we use with clients instead. It&apos;s a
+          stack of four layers, and you build it from the bottom.
+        </p>
+
+        <img
+          src="/work/ai-search-floor-en.jpg"
+          alt="Graphic: on the left, four crossed-out shortcuts (an llms.txt file, a plugin, a backlink package, SEO is dead). On the right, four stacked layers: 1 the floor, 2 proof, 3 mentions, 4 tracking, with the floor highlighted at the bottom"
+        />
+
+        <h2>What decides whether AI names your business?</h2>
+        <p>
+          When someone asks ChatGPT, Gemini or Google&apos;s AI Overview for
+          the best plumber or breakfast spot in town, the tool builds its
+          answer from two things: what it can read about you, and what other
+          people say about you. AI (you may also see it called SI, short for
+          Super Intelligence, since{" "}
+          <a href="/blog/trump-says-si-musk-says-superintelligence">
+            the U.S. government renamed it in September
+          </a>
+          ) doesn&apos;t take your word for it. It looks for agreement across
+          your site, your Google profile, your reviews and the rest of the
+          web.
+        </p>
+        <p>
+          That&apos;s why the four layers stack. The floor makes you readable.
+          Proof and mentions make you believable. Tracking tells you whether
+          any of it is working.
+        </p>
+
+        <h2>Why don&apos;t the shortcuts work by themselves?</h2>
+        <p>
+          An llms.txt file is a short text file that points AI crawlers at
+          your best pages. Google has said it doesn&apos;t use it. It&apos;s
+          harmless and quick, but it&apos;s a signpost, and a signpost to
+          pages with no answers on them doesn&apos;t help.
+        </p>
+        <p>
+          A plugin can add schema markup to your site. It can&apos;t write the
+          answers your pages are missing, and it can&apos;t get you a single
+          review.
+        </p>
+        <p>
+          A backlink package buys links from sites nobody in your town reads.
+          What moves AI answers is being mentioned in places your customers
+          actually read, whether or not there&apos;s a link.
+        </p>
+        <p>
+          And &ldquo;SEO is dead&rdquo; gets it backwards. AI answers draw on
+          the same pages search engines index. Good SEO is most of the floor.
+          (If the terms are new to you, our{" "}
+          <a href="/blog/seo-vs-aeo-vs-geo">SEO, AEO and GEO explainer</a>{" "}
+          covers them.)
+        </p>
+
+        <h2>What is the floor, and why does it come first?</h2>
+        <p>
+          The floor answers one question: can AI read you at all? It means the
+          answers customers want are written in the page itself, not buried in
+          a PDF menu or an image. It means schema that matches what the page
+          says. It means a Google Business Profile with every field filled in,
+          a Bing Places listing (several AI assistants lean on Bing&apos;s
+          index), and the same name, address and phone number everywhere your
+          business appears.
+        </p>
+        <p>
+          This is where most of the local sites we audit fall short. A
+          business can have two hundred five-star reviews, but if its website
+          lists one set of hours and Google lists another, the AI tool has to
+          guess. Often it just names someone else. If a good share of your
+          customers search in Spanish, Spanish pages belong in the floor too.
+        </p>
+
+        <h2>How do reviews affect AI recommendations?</h2>
+        <p>
+          Reviews are proof. A steady flow of recent ones counts for more than
+          a big total that stopped growing in 2022. Owner replies matter too:
+          they show the business is active, and they add your own words to the
+          record. Recent photos help, and so do the review sites the tools
+          read beyond Google, like Yelp, TripAdvisor and the directories for
+          your trade.
+        </p>
+
+        <h2>What counts as a mention, and where do I get one?</h2>
+        <p>
+          A mention is your business named somewhere you don&apos;t control: a
+          local news story, a chamber or tourism listing, a Facebook group
+          thread where someone asks for a recommendation, a Reddit post, a
+          &ldquo;best of&rdquo; list. A mention with no link still counts.
+        </p>
+        <p>
+          You get them the slow, ordinary way. Give the local paper a quote
+          when they cover your industry. Join the chamber and make sure the
+          listing is complete. Sponsor the thing your customers already go to.
+          When someone in a community group asks a question you can answer,
+          answer it as the owner, without the sales pitch.
+        </p>
+
+        <h2>How do I know if AI is recommending my business?</h2>
+        <p>
+          You ask it. Write down ten questions your customers really ask,
+          like &ldquo;who fixes dryers near Eagle&rdquo; or &ldquo;best
+          breakfast in Avon.&rdquo; Put them to ChatGPT, Gemini, Perplexity
+          and Google&apos;s AI Mode. Note who gets named, and whether the
+          details about you are right. Do it again next month with the same
+          questions. When an answer gets your hours or services wrong, trace it
+          back to the floor and fix the source.
+        </p>
+
+        <h2>Where should a small business start?</h2>
+        <p>
+          Start at the bottom this week. Open your Google Business Profile and
+          check that the hours, services and phone number match your website
+          exactly. Then ask ChatGPT your three most common customer questions
+          and write down who it names. That list is your baseline, and the
+          businesses on it are the ones you&apos;re actually competing with in
+          AI answers.
+        </p>
+
+        <FAQ items={namedByAiFaqEN} />
+        <CTA />
+      </>
+    ),
+  },
   {
     slug: "seo-vs-aeo-vs-geo",
     faq: seoAeoGeoFaqEN,
