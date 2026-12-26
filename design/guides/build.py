@@ -66,7 +66,7 @@ CARDS = {
    ("Soporte del sistema de cobro","Square, Toast, Stripe, etc.",["Sistema","Teléfono"]),
    ("Compañía de teléfono","Anota dónde guardas el PIN de portabilidad, no el PIN",["Compañía / tel.","El PIN está en"]),
    ("Dominio y hosting del sitio","Quien te cobra cada año",["Dominio","Hosting"]),
-   ("Perfil de Empresa en Google","Nombre del propietario principal",["Propietario","Teléfono"]),
+   ("Perfil de Negocio de Google","Nombre del propietario principal",["Propietario","Teléfono"]),
    ("Contacto de confianza","Alguien que pueda ayudarte de inmediato",["Nombre","Teléfono"]),
   ],
   note="Nunca escribas contraseñas, PIN ni números de cuenta en esta hoja.",

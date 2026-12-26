@@ -64,6 +64,27 @@ const CTAes = () => (
   </div>
 );
 
+// FAQ answers stay plain strings (they also feed the JSON-LD), so the official
+// fraud-reporting sites are turned into links only when rendered.
+const REPORTING_SITES: Record<string, string> = {
+  "ic3.gov": "https://www.ic3.gov/",
+  "reportfraud.ftc.gov": "https://reportfraud.ftc.gov/",
+  "reportefraude.ftc.gov": "https://reportefraude.ftc.gov/",
+};
+
+const linkReportingSites = (text: string) =>
+  text
+    .split(/(reportfraud\.ftc\.gov|reportefraude\.ftc\.gov|ic3\.gov)/)
+    .map((part, i) =>
+      REPORTING_SITES[part] ? (
+        <a key={i} href={REPORTING_SITES[part]}>
+          {part}
+        </a>
+      ) : (
+        part
+      )
+    );
+
 const FAQ = ({
   items,
   title = "Frequently asked questions",
@@ -77,7 +98,7 @@ const FAQ = ({
       {items.map((item, i) => (
         <div key={i}>
           <dt>{item.q}</dt>
-          <dd>{item.a}</dd>
+          <dd>{linkReportingSites(item.a)}</dd>
         </div>
       ))}
     </dl>
@@ -735,7 +756,7 @@ const seoAeoGeoFaqES = [
   },
   {
     q: "¿Qué hago si la IA da mal mi horario o mis servicios?",
-    a: "Fíjate qué fuente citó el asistente. Casi siempre los datos viejos vienen de un directorio antiguo, de un perfil que nunca reclamaste o de una página vieja de tu propio sitio. Corrige primero tu sitio web y tu Perfil de Empresa en Google, y después los directorios que todavía tengan la información anterior.",
+    a: "Fíjate qué fuente citó el asistente. Casi siempre los datos viejos vienen de un directorio antiguo, de un perfil que nunca reclamaste o de una página vieja de tu propio sitio. Corrige primero tu sitio web y tu Perfil de Negocio de Google, y después los directorios que todavía tengan la información anterior.",
   },
   {
     q: "¿Cómo sé si los asistentes de IA recomiendan mi negocio?",
@@ -789,7 +810,7 @@ const namedByAiFaqES = [
   },
   {
     q: "¿Cuánto tarda un negocio en empezar a aparecer en las respuestas de la IA?",
-    a: "Los arreglos de la base, como corregir horarios o completar el Perfil de Empresa en Google, pueden notarse en pocas semanas, cuando la IA vuelve a rastrear. Las reseñas y las menciones se acumulan en meses. Haz las mismas preguntas cada mes para ver el cambio en lugar de adivinarlo.",
+    a: "Los arreglos de la base, como corregir horarios o completar el Perfil de Negocio de Google, pueden notarse en pocas semanas, cuando la IA vuelve a rastrear. Las reseñas y las menciones se acumulan en meses. Haz las mismas preguntas cada mes para ver el cambio en lugar de adivinarlo.",
   },
   {
     q: "¿Puedo pagar para que ChatGPT o la IA de Google me recomienden?",
@@ -1168,7 +1189,7 @@ export const posts: Post[] = [
     coverAlt:
       "Los primeros 15 minutos después de que hackean tu negocio, en cuatro pasos: frena del minuto 0 al 2, correo del 2 al 5, dinero del 5 al 8 y tu cara pública del 8 al 15",
     keywords:
-      "hackearon mi negocio qué hago, hackearon el correo de mi empresa, me hackearon el Perfil de Empresa en Google, hackearon mi cuenta de Square o Toast, fraude cuenta bancaria de negocio, duplicado de SIM, seguridad para pequeños negocios",
+      "hackearon mi negocio qué hago, hackearon el correo de mi empresa, me hackearon el Perfil de Negocio de Google, hackearon mi cuenta de Square o Toast, fraude cuenta bancaria de negocio, duplicado de SIM, seguridad para pequeños negocios",
     content: (
       <>
         <p>
@@ -1245,7 +1266,7 @@ export const posts: Post[] = [
           reenvío, el ladrón sigue recibiendo copia de tus correos aunque ya
           hayas cambiado la contraseña, incluido el próximo enlace para
           restablecer otra cuenta. Google mismo recomienda{" "}
-          <a href="https://support.google.com/accounts/answer/6294825?hl=es">
+          <a href="https://support.google.com/accounts/answer/6294825?hl=es-419">
             revisar los filtros y reenvíos que no configuraste
           </a>
           . En Microsoft 365 hay otro detalle:{" "}
@@ -1300,7 +1321,7 @@ export const posts: Post[] = [
         </p>
         <ul>
           <li>
-            En tu Perfil de Empresa en Google (<em>Google Business Profile</em>),
+            En tu Perfil de Negocio de Google (<em>Google Business Profile</em>),
             abre la sección de personas y acceso y confirma quién es el
             propietario principal. Verifica también que el teléfono, el sitio
             web y el horario sigan correctos.
@@ -1320,7 +1341,7 @@ export const posts: Post[] = [
         <p>
           Con Google tienes un pequeño margen. Un propietario o administrador
           recién agregado{" "}
-          <a href="https://support.google.com/business/answer/3403100?hl=es">
+          <a href="https://support.google.com/business/answer/3403100?hl=es-419">
             tiene que esperar siete días
           </a>{" "}
           para poder eliminar a otros o transferir la propiedad principal. Eso
@@ -1636,7 +1657,7 @@ export const posts: Post[] = [
     coverAlt:
       "Gráfico de Doble AI titulado Cómo lograr que la IA recomiende tu negocio, con cuatro atajos tachados junto a cuatro capas: la base, la prueba, las menciones y el seguimiento",
     keywords:
-      "cómo aparecer en ChatGPT, que la IA recomiende mi negocio, búsqueda con IA negocio local, visibilidad en IA para pequeños negocios, sirve el llms.txt, reseñas y recomendaciones de IA, Perfil de Empresa en Google IA, negocios latinos Colorado",
+      "cómo aparecer en ChatGPT, que la IA recomiende mi negocio, búsqueda con IA negocio local, visibilidad en IA para pequeños negocios, sirve el llms.txt, reseñas y recomendaciones de IA, Perfil de Negocio de Google IA, negocios latinos Colorado",
     content: (
       <>
         <p>
@@ -1710,7 +1731,7 @@ export const posts: Post[] = [
             página, no escondidas en un menú en PDF o en una imagen.
           </li>
           <li>Que el schema coincida con lo que dice la página.</li>
-          <li>Que tu Perfil de Empresa en Google tenga todos los campos completos.</li>
+          <li>Que tu Perfil de Negocio de Google tenga todos los campos completos.</li>
           <li>
             Que tengas ficha en Bing Places, porque varios asistentes de IA se
             apoyan en el índice de Bing.
@@ -1790,7 +1811,7 @@ export const posts: Post[] = [
 
         <h2>¿Por dónde empieza un negocio pequeño?</h2>
         <p>
-          Por la base, y esta misma semana. Abre tu Perfil de Empresa en Google
+          Por la base, y esta misma semana. Abre tu Perfil de Negocio de Google
           y revisa que el horario, los servicios y el teléfono coincidan
           exactamente con los de tu sitio. Luego hazle a ChatGPT las tres
           preguntas que más te hacen tus clientes y anota a quién nombra. Esa
