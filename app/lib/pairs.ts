@@ -3,6 +3,7 @@
 // and the visible cross-language link. A post absent from this array is
 // invisible on the blog index.
 export const pairs: [string, string?][] = [
+  ["first-15-minutes-after-your-small-business-gets-hacked", "primeros-15-minutos-despues-de-que-hackean-tu-negocio"],
   ["how-a-local-business-gets-named-by-ai", "como-lograr-que-la-ia-recomiende-tu-negocio"],
   ["seo-vs-aeo-vs-geo", "seo-vs-aeo-vs-geo-espanol"],
   ["claude-or-grok-bot-small-business", "claude-o-grok-bot-para-tu-negocio"],

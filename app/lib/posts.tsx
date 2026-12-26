@@ -797,7 +797,668 @@ const namedByAiFaqES = [
   },
 ];
 
+const hackedFaqEN = [
+  {
+    q: "What if I'm already locked out of my business email?",
+    a: "On a clean device, type accounts.google.com or the Microsoft sign-in page yourself and start the recovery from there. If you use Google Workspace or Microsoft 365, another admin on your account can reset your password and sign out every session, which is usually faster. Don't use a recovery link that someone sends you, and don't search for a recovery phone number.",
+  },
+  {
+    q: "Should I pay someone who has taken over my account?",
+    a: "Don't pay or reply in the first 15 minutes. Paying doesn't guarantee you get the account back, and it tells the attacker you'll pay again. Lock what you still control, save the messages as evidence, and use the platform's own recovery process.",
+  },
+  {
+    q: "Is a business bank account protected from fraud like a personal one?",
+    a: "Often not. The federal rule that limits losses from unauthorized electronic transfers covers accounts opened mainly for personal, family or household use. For a business account, what you can recover depends largely on your bank agreement and how fast you report it. Call the bank the minute you see a transfer you didn't make, and ask what your agreement says about deadlines.",
+  },
+  {
+    q: "Where do I report a business hack in the United States?",
+    a: "Start with your bank if money moved. Then file a report with the FBI at ic3.gov and with the FTC at reportfraud.ftc.gov. A local police report can also help, because a bank or insurer may ask for one. If you carry cyber insurance, call that number early, since some policies want to be notified before you hire anyone.",
+  },
+  {
+    q: "Do I have to tell my customers?",
+    a: "If someone posted or sent messages as your business, tell customers right away through a channel you still control, and say which messages to ignore. If customer or employee information may have been taken, state law may require formal notice, so ask an attorney before you decide the matter is closed.",
+  },
+  {
+    q: "How can I tell whether someone is still in my email?",
+    a: "Look at the list of signed-in devices, then at forwarding, filters or inbox rules, recovery phone and email, and connected apps. A forwarding rule you didn't create is the one to look hardest for, because it keeps sending copies of your mail out after you change the password.",
+  },
+];
+
+const hackedFaqES = [
+  {
+    q: "¿Qué hago si ya no puedo entrar al correo de mi negocio?",
+    a: "Desde un equipo limpio, escribe tú mismo accounts.google.com o la página de inicio de sesión de Microsoft y empieza ahí la recuperación. Si usas Google Workspace o Microsoft 365, otro administrador de la cuenta puede cambiar tu contraseña y cerrar todas las sesiones, y suele ser más rápido. No uses enlaces de recuperación que te manden ni busques en internet un teléfono de soporte.",
+  },
+  {
+    q: "¿Debo pagarle a quien me robó la cuenta?",
+    a: "En los primeros 15 minutos, ni pagues ni contestes. Pagar no garantiza que te devuelvan la cuenta y le confirma al atacante que puede volver a cobrarte. Asegura lo que todavía controlas, guarda los mensajes como prueba y usa el proceso de recuperación de la propia plataforma.",
+  },
+  {
+    q: "¿La cuenta bancaria de un negocio tiene la misma protección contra fraudes que una personal?",
+    a: "Muchas veces no. En Estados Unidos, la norma federal que limita las pérdidas por transferencias electrónicas no autorizadas cubre las cuentas abiertas principalmente para uso personal, familiar o del hogar. En una cuenta de negocio, lo que puedas recuperar depende en buena parte de tu contrato con el banco y de qué tan rápido avises. Llama en cuanto veas una transferencia que no hiciste y pregunta qué plazos marca tu contrato.",
+  },
+  {
+    q: "¿Dónde se denuncia el hackeo de un negocio en Estados Unidos?",
+    a: "Si hubo movimientos de dinero, empieza por tu banco. Después presenta una denuncia ante el FBI en ic3.gov y ante la FTC en reportefraude.ftc.gov. También puede servirte un reporte de la policía local, porque el banco o la aseguradora podrían pedírtelo. Si tienes seguro cibernético, llama pronto: algunas pólizas exigen que avises antes de contratar a alguien.",
+  },
+  {
+    q: "¿Tengo que avisarles a mis clientes?",
+    a: "Si alguien publicó o mandó mensajes a nombre de tu negocio, avísales de inmediato por un canal que todavía controles y diles qué mensajes deben ignorar. Si pudieron llevarse datos de clientes o empleados, la ley de tu estado podría obligarte a notificarlo formalmente. Consúltalo con un abogado antes de dar el asunto por cerrado.",
+  },
+  {
+    q: "¿Cómo sé si alguien sigue dentro de mi correo?",
+    a: "Revisa la lista de dispositivos conectados y después el reenvío, los filtros o reglas, el teléfono y el correo de recuperación, y las aplicaciones conectadas. Busca sobre todo reglas de reenvío que tú no hayas creado, porque siguen mandando copias de tus mensajes aunque cambies la contraseña.",
+  },
+];
+
 export const posts: Post[] = [
+  {
+    slug: "first-15-minutes-after-your-small-business-gets-hacked",
+    faq: hackedFaqEN,
+    title: "The first 15 minutes after your small business gets hacked",
+    seoTitle: "Small business hacked? The first 15 minutes",
+    excerpt:
+      "What to do, in order, when your business gets hacked: stop, lock your email, protect the money, then secure Google and social. Includes a free printable card.",
+    date: "December 25, 2026",
+    dateISO: "2026-12-25",
+    category: "Digital Strategy",
+    readTime: "7 min read",
+    coverImage: "/work/first-15-minutes-en.jpg",
+    coverAlt:
+      "The first 15 minutes after your small business gets hacked, in four steps: stop at minutes 0 to 2, email at 2 to 5, money at 5 to 8, front door at 8 to 15",
+    keywords:
+      "small business hacked what to do, business email hacked first steps, Google Business Profile hacked, Square or Toast account hacked, business bank account fraud, SIM swap small business, printable hack emergency card",
+    content: (
+      <>
+        <p>
+          It&apos;s 11:40 on a Friday, the lunch line is forming, and your
+          phone buzzes: your business email password was just changed. You
+          didn&apos;t change it.
+        </p>
+        <p>
+          What you do next matters more than how the thief got in. One stolen
+          password is a bad afternoon. It turns into a shutdown when the same
+          person uses your email to reset the bank, the register and your
+          Google listing while you&apos;re busy arguing with them by text. So
+          work in this order, even if something further down the list feels
+          louder.
+        </p>
+        <p>
+          We put the whole thing on one page you can fill in today and pin up
+          in the back office:{" "}
+          <a href="/guides/back-office-emergency-card-en.pdf">
+            download the Back-Office Emergency Card (PDF)
+          </a>
+          .
+        </p>
+
+        <h2>What should you do in the first two minutes?</h2>
+        <p>
+          Stop for ten seconds. Whoever did this is counting on you to rush.
+        </p>
+        <p>
+          Don&apos;t reply to them and don&apos;t pay them. Don&apos;t delete
+          the alerts, texts or emails either, because your bank and the
+          platforms may ask for them. Take screenshots and write down what
+          happened and at what time. Paper is fine.
+        </p>
+        <p>
+          If you think a computer or POS tablet is infected, take it off the
+          Wi-Fi and unplug any network cable. Then move to a different device
+          that you trust. Never change a password on the infected one: if
+          something on it is recording what you type, you&apos;d be handing
+          over the new password too.
+        </p>
+
+        <h2>Which account should you lock first? (Minutes 2&ndash;5)</h2>
+        <p>
+          Your main business email, even if the alert came from somewhere else.
+          Almost every other account you own sends its &ldquo;reset your
+          password&rdquo; link there, so whoever holds the inbox can walk into
+          the rest.
+        </p>
+        <p>
+          On the clean device, type the address yourself instead of tapping a
+          link in an alert. Then go through this list:
+        </p>
+        <ol>
+          <li>Set a long password you&apos;ve never used anywhere.</li>
+          <li>Sign out of every session and every device.</li>
+          <li>
+            Screenshot any forwarding address, filter or inbox rule you
+            didn&apos;t create, then delete it.
+          </li>
+          <li>
+            Check that the recovery phone and recovery email are still yours.
+          </li>
+          <li>Remove connected apps you don&apos;t recognize.</li>
+          <li>
+            Turn on two-factor sign-in with an authenticator app, or set up a
+            passkey.
+          </li>
+        </ol>
+        <p>
+          The third step is easy to miss. A forwarding rule keeps sending
+          copies of your mail to a stranger after the password changes, which
+          means they see the next reset link too. Google tells people with a
+          compromised account to{" "}
+          <a href="https://support.google.com/accounts/answer/6294825">
+            check for filters and forwarding they didn&apos;t set up
+          </a>
+          . On Microsoft 365 there&apos;s one more catch:{" "}
+          <a href="https://learn.microsoft.com/en-us/defender-office-365/responding-to-a-compromised-email-account">
+            app passwords aren&apos;t revoked when you reset the main password
+          </a>
+          , so you or your admin has to remove those separately.
+        </p>
+
+        <h2>How do you protect the money? (Minutes 5&ndash;8)</h2>
+        <p>
+          Open your banking app and freeze the cards. Then call the fraud
+          number printed on the back of the card. Don&apos;t use a number from
+          an email, a text, a pop-up or a search ad. If a transfer went out
+          that you didn&apos;t approve, say so plainly, ask the bank to recall
+          or reverse it, and write down the reference number and the name of
+          the person you spoke with.
+        </p>
+        <p>
+          Speed counts for more here than it does on a personal account. The
+          federal rule that limits a consumer&apos;s losses from unauthorized
+          electronic transfers generally doesn&apos;t cover business accounts,
+          so what you get back can come down to your bank agreement and how
+          soon you called.
+        </p>
+        <p>
+          Next, sign in to Square, Toast, Stripe or whatever runs your
+          register. Change the password, remove staff logins you don&apos;t
+          recognize, and look at the bank account your deposits go to. A thief
+          who changes that one field gets tomorrow&apos;s sales. Check your
+          payment apps the same way.
+        </p>
+        <p>
+          Two scams tend to show up right about now. In the first, someone
+          calls as your bank&apos;s fraud department and asks you to move your
+          money to a &ldquo;safe account.&rdquo; Your bank won&apos;t ask for
+          that, and the FTC{" "}
+          <a href="https://consumer.ftc.gov/consumer-alerts/2024/03/will-your-bank-or-investment-fund-stop-transfer-scammer-probably-not">
+            calls it outright theft
+          </a>
+          . Hang up and dial the number on your card. In the second, a
+          &ldquo;recovery expert&rdquo; offers to get your money or your
+          Instagram back for a fee. That&apos;s{" "}
+          <a href="https://consumer.ftc.gov/articles/refund-and-recovery-scams">
+            another scammer working the same victim
+          </a>
+          .
+        </p>
+
+        <h2>How do you lock Google, social media and your domain? (Minutes 8&ndash;15)</h2>
+        <p>
+          This is what your customers see: your hours, your phone number, your
+          posts, your website. Open each account, find the list of people with
+          access, and remove anyone who shouldn&apos;t be there.
+        </p>
+        <ul>
+          <li>
+            On your Google Business Profile, open &ldquo;People and
+            access&rdquo; and confirm who the primary owner is. Then make sure
+            the phone number, website and hours are still right.
+          </li>
+          <li>
+            On Facebook and Instagram, check the people and partners in your
+            Meta business settings, plus any ads you didn&apos;t start.
+          </li>
+          <li>
+            At your domain registrar (GoDaddy, Cloudflare or whoever bills you
+            each year), change the password and confirm the domain is locked
+            against transfer. Your website and your email address both depend
+            on it.
+          </li>
+        </ul>
+        <p>
+          Google gives you a little breathing room. A newly added owner or
+          manager{" "}
+          <a href="https://support.google.com/business/answer/3403100">
+            has to wait seven days
+          </a>{" "}
+          before removing other people or transferring primary ownership.
+          That&apos;s no help if they&apos;re signed in as you, which is
+          another reason email goes first.
+        </p>
+        <p>
+          One thing jumps the line. If your phone suddenly shows &ldquo;No
+          Service&rdquo; or &ldquo;SOS&rdquo; in a place where it normally
+          works, someone may have moved your number to their own phone, and
+          your text codes are going to them. Borrow another phone and call your
+          carrier right then, whatever minute you&apos;re on. Ask them to
+          restore your number, lock the SIM and add a port-out PIN.
+        </p>
+
+        <h2>Which panic mistakes make a hack worse?</h2>
+        <ul>
+          <li>
+            Clicking a &ldquo;recover your account&rdquo; link in a DM or a
+            search ad.
+          </li>
+          <li>Paying an account that promises to un-hack yours.</li>
+          <li>
+            Changing <em>Tacos2025</em> to <em>Tacos2026</em>. Anyone holding
+            the old one will try that.
+          </li>
+          <li>
+            Resetting the email password and leaving the forwarding rule in
+            place.
+          </li>
+          <li>
+            Deleting everything out of embarrassment before you&apos;ve
+            reported it.
+          </li>
+        </ul>
+        <p>
+          Fifteen minutes is a target, by the way. Hold times are real, and
+          you may be on with the bank for forty minutes. If two people are in
+          the shop, one stays on the phone while the other starts on the next
+          account. The order matters more than the clock.
+        </p>
+
+        <h2>What can you do on a calm day so this never gets that far?</h2>
+        <p>
+          Pick a slow morning. If you only have time for one item, take the
+          first.
+        </p>
+        <ul>
+          <li>
+            Turn on an authenticator app or passkeys for email, banking and
+            your POS, and stop relying on text-message codes.
+          </li>
+          <li>
+            Use a password manager, so that no two accounts share a password.
+          </li>
+          <li>
+            Call your carrier, set a port-out PIN and ask about a SIM lock.
+          </li>
+          <li>
+            Give banking and POS their own email address, one you never publish
+            on your website.
+          </li>
+          <li>
+            Print your backup codes and keep them somewhere locked, away from
+            the computer.
+          </li>
+          <li>
+            Go through the access lists on Google, Facebook and Instagram.
+            Repeat that the day anyone leaves.
+          </li>
+        </ul>
+        <p>
+          Then test it. Leave your phone in the truck and try to get into your
+          email, password manager, bank and POS from another device. An
+          authenticator app keeps strangers out, but if it lives on one phone
+          and that phone ends up in the river, it keeps you out too. If you get
+          stuck, turn on the authenticator&apos;s backup or add a second
+          device, and register a spare security key on the accounts that allow
+          one. Make sure your only copy of the backup codes isn&apos;t on the
+          phone you just lost. While you&apos;re at it, keep an encrypted copy
+          of your licenses, insurance and tax papers somewhere other than the
+          office computer.
+        </p>
+        <p>
+          If a former manager still owns your Google profile, fix that this
+          week. It&apos;s much easier to sort out while you&apos;re both on
+          good terms. (Here&apos;s{" "}
+          <a href="/blog/google-business-profile-ai-asset">
+            why that profile is worth protecting
+          </a>
+          .)
+        </p>
+        <p>
+          We aren&apos;t a security company. Doble AI does bilingual AI
+          implementation, and that work touches a client&apos;s email, website
+          and Google profile, so our onboarding includes a 10-minute account
+          lock-down checklist along these lines.
+        </p>
+
+        <h2>What goes on the Back-Office Emergency Card?</h2>
+        <p>
+          The six steps are on top. Underneath are blanks for the numbers and
+          names you won&apos;t want to hunt for: bank fraud line, POS support,
+          phone carrier, domain and website host, the primary owner of your
+          Google profile, and one person you trust to help.
+        </p>
+        <a href="/guides/back-office-emergency-card-en.pdf">
+          <img
+            src="/work/back-office-emergency-card-en.jpg"
+            className="mb-6"
+            alt="Printable Back-Office Emergency Card with six numbered steps for the first 15 minutes after a hack and six fill-in boxes for emergency contacts"
+          />
+        </a>
+        <p>
+          <a href="/guides/back-office-emergency-card-en.pdf">
+            Download the card as a PDF
+          </a>{" "}
+          or <a href="/guides/back-office-emergency-card-en.html">open the
+          print version in your browser</a>. There&apos;s also a{" "}
+          <a href="/guides/tarjeta-de-emergencia-es.pdf">Spanish card</a>, if
+          that&apos;s what your crew reads. Write down where the passwords and
+          PINs are kept, never the passwords themselves. It&apos;s going on a
+          wall.
+        </p>
+        <p>
+          Fill it in with the bank card in your hand, so the fraud number comes
+          off the card and not out of a search result.
+        </p>
+
+        <FAQ items={hackedFaqEN} />
+        <CTA />
+      </>
+    ),
+  },
+  {
+    slug: "primeros-15-minutos-despues-de-que-hackean-tu-negocio",
+    faq: hackedFaqES,
+    title: "Los primeros 15 minutos después de que hackean tu negocio",
+    seoTitle: "¿Hackearon tu negocio? Los primeros 15 minutos",
+    excerpt:
+      "Qué hacer, y en qué orden, si hackean tu negocio: frenar, asegurar el correo, proteger el dinero y cuidar Google y redes. Con tarjeta gratis para imprimir.",
+    date: "25 de diciembre de 2026",
+    dateISO: "2026-12-25",
+    category: "Estrategia Digital",
+    readTime: "8 min de lectura",
+    coverImage: "/work/first-15-minutes-es.jpg",
+    coverAlt:
+      "Los primeros 15 minutos después de que hackean tu negocio, en cuatro pasos: frena del minuto 0 al 2, correo del 2 al 5, dinero del 5 al 8 y tu cara pública del 8 al 15",
+    keywords:
+      "hackearon mi negocio qué hago, hackearon el correo de mi empresa, me hackearon el Perfil de Empresa en Google, hackearon mi cuenta de Square o Toast, fraude cuenta bancaria de negocio, duplicado de SIM, seguridad para pequeños negocios",
+    content: (
+      <>
+        <p>
+          Viernes, 11:40 de la mañana. Ya se está formando la fila del almuerzo
+          y te llega un aviso al celular: alguien cambió la contraseña del
+          correo de tu negocio, y no fuiste tú.
+        </p>
+        <p>
+          En ese momento, lo que hagas después importa más que averiguar cómo
+          entraron. Que te roben una contraseña te arruina la tarde. Lo que
+          puede cerrarte el negocio es que, mientras discutes por mensaje con
+          el ladrón, él use tu correo para entrar al banco, a la caja y a tu
+          perfil de Google. Por eso conviene seguir un orden, aunque otra cosa
+          te parezca más urgente.
+        </p>
+        <p>
+          Lo resumimos en una sola hoja para que la llenes hoy y la pegues en
+          la oficina:{" "}
+          <a href="/guides/tarjeta-de-emergencia-es.pdf">
+            descarga la Tarjeta de Emergencia (PDF)
+          </a>
+          .
+        </p>
+
+        <h2>¿Qué hago en los primeros dos minutos?</h2>
+        <p>
+          Respira diez segundos. Quien te atacó cuenta con que actúes a las
+          carreras.
+        </p>
+        <p>
+          No le contestes ni le pagues. Tampoco borres avisos, mensajes ni
+          correos, porque el banco o las plataformas te los pueden pedir. Toma
+          capturas de pantalla y anota qué pasó y a qué hora, aunque sea en un
+          papel.
+        </p>
+        <p>
+          Si sospechas que una computadora o la tableta de la caja está
+          infectada, desconéctala del wifi y quítale el cable de red si lo
+          tiene. Sigue desde otro equipo en el que confíes. Nunca cambies
+          contraseñas en el equipo infectado: si tiene un programa que registra
+          lo que escribes, le estarías entregando también la contraseña nueva.
+        </p>
+
+        <h2>¿Qué cuenta aseguro primero? (minutos 2 a 5)</h2>
+        <p>
+          El correo principal del negocio, aunque el aviso haya llegado de otro
+          lado. Es la llave maestra: casi todas tus cuentas mandan ahí el
+          enlace para restablecer la contraseña, así que quien controla tu
+          correo puede entrar a todo lo demás.
+        </p>
+        <p>
+          Desde el equipo limpio, escribe tú mismo la dirección en el navegador
+          en lugar de tocar el enlace del aviso. Después haz lo siguiente:
+        </p>
+        <ol>
+          <li>Pon una contraseña larga que no hayas usado en ningún lado.</li>
+          <li>Cierra la sesión en todos los dispositivos.</li>
+          <li>
+            Busca reenvíos, filtros o reglas que tú no hayas creado. Tómales
+            captura y bórralos.
+          </li>
+          <li>
+            Confirma que el teléfono y el correo de recuperación sigan siendo
+            los tuyos.
+          </li>
+          <li>Quita las aplicaciones conectadas que no reconozcas.</li>
+          <li>
+            Activa la verificación en dos pasos con una aplicación de
+            autenticación, o crea una llave de acceso (<em>passkey</em>).
+          </li>
+        </ol>
+        <p>
+          El tercer paso es fácil de pasar por alto. Si dejas una regla de
+          reenvío, el ladrón sigue recibiendo copia de tus correos aunque ya
+          hayas cambiado la contraseña, incluido el próximo enlace para
+          restablecer otra cuenta. Google mismo recomienda{" "}
+          <a href="https://support.google.com/accounts/answer/6294825?hl=es">
+            revisar los filtros y reenvíos que no configuraste
+          </a>
+          . En Microsoft 365 hay otro detalle:{" "}
+          <a href="https://learn.microsoft.com/en-us/defender-office-365/responding-to-a-compromised-email-account">
+            las contraseñas de aplicación no se anulan al cambiar la principal
+          </a>{" "}
+          (página en inglés), y hay que eliminarlas aparte.
+        </p>
+
+        <h2>¿Cómo protejo el dinero? (minutos 5 a 8)</h2>
+        <p>
+          Entra a la aplicación de tu banco y congela las tarjetas. Luego llama
+          al número de fraudes que viene al reverso de la tarjeta, nunca a uno
+          que te haya llegado por correo, por mensaje o en una ventana
+          emergente. Si salió una transferencia que no autorizaste, dilo con
+          todas sus letras, pide que la reviertan y anota el número de
+          referencia y el nombre de quien te atendió.
+        </p>
+        <p>
+          Con una cuenta de negocio, la rapidez pesa todavía más. En Estados
+          Unidos, la norma federal que limita lo que pierde un consumidor por
+          transferencias electrónicas no autorizadas por lo general no cubre
+          las cuentas comerciales. Lo que recuperes puede depender de tu
+          contrato con el banco y de qué tan pronto hayas llamado.
+        </p>
+        <p>
+          Sigue con Square, Toast, Stripe o el sistema que uses para cobrar.
+          Cambia la contraseña, elimina los accesos de empleados que no
+          reconozcas y revisa en qué cuenta bancaria caen tus depósitos: si el
+          ladrón cambia ese dato, se queda con las ventas de mañana. Haz la
+          misma revisión en tus aplicaciones de pago.
+        </p>
+        <p>
+          Más o menos a esta altura suelen aparecer dos estafas. En una, te
+          llama alguien que dice ser del departamento de fraudes y te pide
+          pasar tu dinero a una &ldquo;cuenta segura&rdquo;. Tu banco no te va
+          a pedir eso; la FTC{" "}
+          <a href="https://consumer.ftc.gov/consumer-alerts/2024/03/will-your-bank-or-investment-fund-stop-transfer-scammer-probably-not">
+            lo llama robo, sin rodeos
+          </a>{" "}
+          (en inglés). Cuelga y marca el número de tu tarjeta. En la otra, un
+          supuesto experto en recuperación te ofrece rescatar tu dinero o tu
+          Instagram a cambio de un pago. Es otro estafador, y ya sabe que
+          acabas de caer en una.
+        </p>
+
+        <h2>¿Cómo aseguro Google, las redes y el dominio? (minutos 8 a 15)</h2>
+        <p>
+          Aquí está lo que ven tus clientes: tu horario, tu teléfono, tus
+          publicaciones, tu página. Entra a cada cuenta, busca la lista de
+          personas con acceso y saca a quien no deba estar.
+        </p>
+        <ul>
+          <li>
+            En tu Perfil de Empresa en Google (<em>Google Business Profile</em>),
+            abre la sección de personas y acceso y confirma quién es el
+            propietario principal. Verifica también que el teléfono, el sitio
+            web y el horario sigan correctos.
+          </li>
+          <li>
+            En Facebook e Instagram, revisa las personas y los socios en la
+            configuración del negocio en Meta, y fíjate si hay anuncios que tú
+            no pusiste.
+          </li>
+          <li>
+            Donde registraste tu dominio (GoDaddy, Cloudflare o quien te cobre
+            cada año), cambia la contraseña y confirma que el dominio esté
+            bloqueado contra transferencias. De él dependen tu sitio y tu
+            correo.
+          </li>
+        </ul>
+        <p>
+          Con Google tienes un pequeño margen. Un propietario o administrador
+          recién agregado{" "}
+          <a href="https://support.google.com/business/answer/3403100?hl=es">
+            tiene que esperar siete días
+          </a>{" "}
+          para poder eliminar a otros o transferir la propiedad principal. Eso
+          no te sirve si entraron con tu propia cuenta, y es otra razón para
+          empezar por el correo.
+        </p>
+        <p>
+          Hay una sola cosa que se salta la fila. Si tu celular de repente dice
+          &ldquo;Sin servicio&rdquo; o &ldquo;SOS&rdquo; en un lugar donde
+          siempre tiene señal, es posible que alguien haya pasado tu número a
+          otro teléfono y esté recibiendo tus códigos. Pide un teléfono
+          prestado y llama a tu compañía en ese instante, vayas en el minuto
+          que vayas. Pide que te devuelvan el número, que bloqueen la SIM y que
+          agreguen un PIN de portabilidad, que es la clave que se exige para
+          pasar tu línea a otra compañía.
+        </p>
+
+        <h2>¿Qué errores empeoran un hackeo?</h2>
+        <ul>
+          <li>
+            Tocar un enlace para &ldquo;recuperar tu cuenta&rdquo; que te llegó
+            por mensaje directo o que salió en un anuncio del buscador.
+          </li>
+          <li>Pagarle a una cuenta que promete &ldquo;deshackearte&rdquo;.</li>
+          <li>
+            Cambiar <em>Tacos2025</em> por <em>Tacos2026</em>. Es lo primero
+            que va a probar quien ya tiene la anterior.
+          </li>
+          <li>
+            Cambiar la contraseña del correo y dejar activa la regla de
+            reenvío.
+          </li>
+          <li>Borrarlo todo por vergüenza antes de haberlo denunciado.</li>
+        </ul>
+        <p>
+          Los quince minutos son una meta, no un examen. El banco te puede
+          tener cuarenta minutos en espera. Si hay dos personas en el local,
+          que una se quede al teléfono mientras la otra avanza con la siguiente
+          cuenta. Importa más respetar el orden que ganarle al reloj.
+        </p>
+
+        <h2>¿Qué puedo dejar listo en un día tranquilo?</h2>
+        <p>
+          Aprovecha una mañana sin mucha clientela. Si solo te alcanza el
+          tiempo para una cosa, que sea la primera.
+        </p>
+        <ul>
+          <li>
+            Activa una aplicación de autenticación o llaves de acceso en el
+            correo, el banco y el sistema de cobro, y deja de depender de los
+            códigos por mensaje de texto.
+          </li>
+          <li>
+            Usa un administrador de contraseñas para no repetir ninguna.
+          </li>
+          <li>
+            Llama a tu compañía de teléfono, pon un PIN de portabilidad y
+            pregunta cómo bloquear la SIM.
+          </li>
+          <li>
+            Usa un correo aparte para el banco y el sistema de cobro, uno que
+            no aparezca en tu página.
+          </li>
+          <li>
+            Imprime tus códigos de respaldo y guárdalos bajo llave, lejos de la
+            computadora.
+          </li>
+          <li>
+            Revisa quién tiene acceso a Google, Facebook e Instagram, y vuelve
+            a hacerlo el mismo día en que alguien deje de trabajar contigo.
+          </li>
+        </ul>
+        <p>
+          Después haz la prueba. Deja el celular en la camioneta e intenta
+          entrar desde otro equipo al correo, al administrador de contraseñas,
+          al banco y al sistema de cobro. La aplicación de autenticación no
+          deja pasar a extraños, pero si solo la tienes en un teléfono y ese
+          teléfono termina en el río, tampoco te va a dejar pasar a ti. Si te
+          quedas afuera, activa la copia de seguridad de la aplicación o agrega
+          un segundo dispositivo, y registra una llave de seguridad física de
+          repuesto en las cuentas que lo permitan. Que la única copia de tus
+          códigos de respaldo no esté en el mismo celular que perdiste. De
+          paso, guarda una copia cifrada de tus licencias, seguros y papeles de
+          impuestos fuera de la computadora de la oficina.
+        </p>
+        <p>
+          Si un antiguo gerente sigue como propietario de tu perfil de Google,
+          arréglalo esta semana, mientras se lleven bien. Aquí te contamos{" "}
+          <a href="/blog/perfil-google-business-activo-ia">
+            por qué vale la pena cuidar ese perfil
+          </a>
+          .
+        </p>
+        <p>
+          No somos una empresa de seguridad. En Doble AI nos dedicamos a la
+          implementación bilingüe de IA, y para eso trabajamos con el correo,
+          el sitio y el perfil de Google de cada cliente. Por eso, cuando
+          empezamos con alguien, incluimos una lista de 10 minutos para
+          asegurar sus cuentas, muy parecida a esta.
+        </p>
+
+        <h2>¿Qué lleva la Tarjeta de Emergencia?</h2>
+        <p>
+          Arriba están los seis pasos. Abajo hay espacios para los datos que no
+          vas a querer buscar en pleno susto: la línea de fraudes del banco, el
+          soporte del sistema de cobro, tu compañía de teléfono, el dominio y
+          el hosting, el propietario principal de tu perfil de Google y una
+          persona de confianza.
+        </p>
+        <a href="/guides/tarjeta-de-emergencia-es.pdf">
+          <img
+            src="/work/back-office-emergency-card-es.jpg"
+            className="mb-6"
+            alt="Tarjeta de Emergencia para imprimir, con seis pasos numerados para los primeros 15 minutos después de un hackeo y seis recuadros para anotar contactos"
+          />
+        </a>
+        <p>
+          <a href="/guides/tarjeta-de-emergencia-es.pdf">
+            Descarga la tarjeta en PDF
+          </a>{" "}
+          o <a href="/guides/tarjeta-de-emergencia-es.html">ábrela en el
+          navegador para imprimirla</a>. También hay una{" "}
+          <a href="/guides/back-office-emergency-card-en.pdf">
+            versión en inglés
+          </a>
+          . Anota dónde guardas las contraseñas y los PIN, pero nunca las
+          contraseñas mismas, porque la hoja va a estar a la vista.
+        </p>
+        <p>
+          Llénala con la tarjeta del banco en la mano. Así copias el número de
+          fraudes directamente del reverso y no de un resultado de búsqueda.
+        </p>
+
+        <FAQ items={hackedFaqES} title="Preguntas frecuentes" />
+        <CTAes />
+      </>
+    ),
+  },
   {
     slug: "how-a-local-business-gets-named-by-ai",
     faq: namedByAiFaqEN,
